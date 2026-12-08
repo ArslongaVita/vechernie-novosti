@@ -1,299 +1,6 @@
 {
   "editions": [
     {
-      "date": "2026-12-03",
-      "releaseAt": "2026-12-03T20:00:00+03:00",
-      "updatedAt": "2026-12-03T13:25:45.764589+00:00",
-      "prepared": true,
-      "note": "Автоматическая подборка русскоязычных СМИ. Telegram отмечен прямыми ссылками; свежие посты каналов доступны ниже. Рейтинг отражает освещение темы, а не число репостов.",
-      "world": [
-        {
-          "title": "CNN: Пентагоном при Хегсете управляет его подруга-пиарщица",
-          "summary": "В подборке публикаций: EADaily, Meduza, Радио Свобода. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "EADaily",
-              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR2c4a3dDb25STDlidnlHR21vcnU0UElUdUpXMWNpTDlZWXNaeU9yN3Q5UnR3UWp0SjJDX1BEbjVUS1R4WTlpdk5nU0hfeGljMUdRMGk0Z0lzMkkzdFQxVjhqY2lfZXFCQXVWdEh4eDFKakxQLU1JcnFfMlRrM1dob2ZXaklqMTBUTmNoLTdfb193X0N5SDdZa0QxZURaX280V0HSAaYBQVVfeXFMTTNyUVFfM1MyVFhDSkFwR3c2Wm5qTXZ0bXI5bzAxTGtGUk1Kd1ctZTV6eGhpMXV4Y0RVMzBYSFNwUWNxQThhTTRxbUw0dmMzYktyU2E5bXFUcnpwQ1A4dy04cGZ0UWZHOVdaSXBpZ2I5UmxITEdLMjNlUnJ3UmsxaE10TGZjOEZSNmJfbGNTaGdYTTdMQWhRLUZQNWpBNlJpdDZ0VVlsQQ?oc=5"
-            },
-            {
-              "name": "Meduza",
-              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTFdHUjlfMk8wbzRyYVFDTVR4MW5hb3FwOW9JcVVNMWpGSC15NXJEOV95QWo5VXBDbm81bEhUMHQyblNMLWtIejdOb1ozTWpLeHpMTkRPVW9QVk02bXNWbWR2V3MzZ3luMUkwcnJQWnpOazBja19qaXBON1JCY2JENGloaU1qeDI3dHFrLXBUR1ItYm9qTVJ0NFozQnFlQmxJUWVDemRwVEtpMnAzOTJVU01XTFU3b0RBSDlJVXBhdzhJYWlDb1NRaXZwOXlSN2ZFcmVWRTRxR2tsS0s4NmZzUWFFblJ4N0hOaTN0ZVdvLWZIVkFjQ0k2Ujk3WUJrX0QxanJnT0Zzd3NkQTNIa19yZElNa9IBmAJBVV95cUxNSE1leU9uZTNRSmhKV2pBRmlubEZOU004aXBHanNpd1cxb0FMMmZ1OWlyUmhsZm0wRnlyYXdibk9kNW8wQWtNQ0VnR3FweHpVRWZyV0wzVDhoVXlpUm9XU3djamVpSmtLU21nSTBzSDNLZjdtZC1Xb3RTYkJzdEJnZ1JQNTFYeWhkTUZLdGJXenE1dS16ZFNJX2gzV1lDSzR5OHdleEQ0SjlTN1NPTllUeE1lZEF4eGdyanBQME5ycnFRTi1sOTZSd2lMY1pycGZmU2k5VGFYN1FFcGpOTkVHNkRDcUZra3YtSzFXbjVaOGNha1Q4eldkZWc5Z3hsUVhYSkRERjlGY3JnWWRnTmpXNmdfWjV3Qnpa?oc=5"
-            },
-            {
-              "name": "Радио Свобода",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ01qdzZxcjZwTGxWWEszN2dIaEpGVEJYaVBwNEVHRzQwRTIzZU1kLV9FNDZXQnV3UUF6TUkxMDNueG5pNDk0Z3JMZ2tSaGFKWW9sWmhoOV9RWGdsa0U1RlN3dGVuWUpEUnJhTkFvMTVNc1pFNEYwdWh5ZlBBTjFzZ3dPSW15djB4TVlCdVpBcTdVNXJJbTZMdlRIWkFOUU0xcktQVFdn0gGoAUFVX3lxTE56bmtKWFJSdmpwLVNPd1RkYzMySG41QXVqZ0ZnTlAwNURmM2tiNV9vV3BWc2tUUGRKNmhyaGZlN3VjZnJ3ZjJPQ0xSM2xsV0FoSkhRQUsxRTRBYVRweWg3b3NoUkI0M3o0dGJjQlE0d0l5NGM2allsSkFkcjcyaDd0Y3J5X0JITmtpSEpYNlNTR180ZDBWa0JGMFhiRXFlaUd4NmFzTFhSbA?oc=5"
-            },
-            {
-              "name": "BBC",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BNkN6VW4xTUcyb3V2TXllei1SUS1KNkFYZEI4QnRBSzJpQktiZ3ZLMHNtY3U1dW05MU1WMU5PUWdOVDRCMDFva2hBTlRtYW9fV1hKMDNwaVdBYjU4MHRB0gFkQVVfeXFMUGpXQndSdE83Ym1aZUhxTmU3dHFMNDdVcjRQNXJ6SWpWTjBuZG5RbW1lM1NRYTB5NXZSRVZCa2ZEdjNOZ1BVdkduRURWX18zSTlrZ01lQWhLbEZiTXlFb1p3UktGNA?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T02:30:00+00:00"
-        },
-        {
-          "title": "МИД РФ выразил протест послам Албании и Ливии из-за атаки ВСУ на корабль",
-          "summary": "В подборке публикаций: Ведомости, Радио Свобода, Європейська правда. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "Ведомости",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44aElnckZ0VERTOW9pUWdYVU1XY25hT3pNXzdvNklIU0kyU0VGS2hLUDU5ME9JM1hyeTFPbElJaHlBZnpMNW1Ec0o5RUg4VjA0Zl81LVpEYzJGY1RlOF9LeXZqUUE0NHN3aHJXMXk4UWp3U2VOVE1sWFE3enA?oc=5"
-            },
-            {
-              "name": "Радио Свобода",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDIxUTAyck9rdkF6VzY5aDJLV1UxOXV1QW1mNFNSUGtLckxVMER2VC0ydzRaUnlmMkxmdnpDSV9VQmVQdlBrUjQyVWc2UVNTNGVIS0ktb0RTcHYtdC1mb2piVVE4Vk5hcXNaMEx0OGVDblhhcUpvSDVaVG9SSE9xcjVVTldhTVZwTTRTOG4xemE1NGVnZHJIY1VzdVJMUdIBoAFBVV95cUxPSUk4blptZlRvRk1Nd0NrZ2RlX0R2YkpHalVyQk96YzBIMVNfMEhWblpNQ1o0eXpKaDZFVzJocm03RUlBX0ZTN3hFUlFxa190dF91RFJEX3g0WVdKcEtDZGJVcWhiZUI1MFV4YlJhemZJakgyTEVDelZSRjdiUUZYY0JHWTJ0ZnZjN2pCVnRYU3NfMVVJQV9YM01Vay1YTWdD?oc=5"
-            },
-            {
-              "name": "Європейська правда",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZR3hDOGZlT3RBYk5xSGZFVm12a1F3NnlSVkRlZFRkTVljRV9PNi1PaUFzbGJtV1kwS1hyRm5lazNzOU8wN2RRaW12M0dGNnhkd2w4aUc2dml2NFE2ZGlFcU9iaURBZC12b2JlSFF2RQ?oc=5"
-            },
-            {
-              "name": "Интерфакс",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZQkdCZXd0eW05MEdPNFpBd0NVQ3hocXpnWkxDOGdCYkx6UVJvTERhTVNDWDJOY3V3WHQtTHZQcVNqZVdyeW1ORnVOZENuN0XSAUtBVV95cUxPMUdYY1dRQ3FCMGQxMHY1Rk5FSXpJSHNXTXBoc1AtYUlGdEJNS0dQT09HOUh2RmFHaDZsa0tfR19WaTFiTjBCUVpDVTQ?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-02T14:06:17+00:00"
-        },
-        {
-          "title": "Хуситы атаковали ракетой столицу Саудовской Аравии",
-          "summary": "В подборке публикаций: EADaily, Интерфакс, Investing.com. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "EADaily",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNelhkZnBMZXRaZl9aek1zZlNiaHBlSnQ2NVFJRUZvS05lV0llSC1fZldJbm9TN3N4a2t6OGNudHF1RzVjSE5ZYXFaNF93cXkyT084UC1tbmdLZldQY0pIRWNXLUVQSkdHc3k2bDhwa2pUSlo5VERqc1JQckZVS2J1ZWlIdGVQU2NObTdwVFR4aFA4WXPSAZcBQVVfeXFMUE1ZcGpPWTNwLW5UZ0hMMGtTcjBPalRPeGZNOG04dXIyNldZVzBIbXBob2hvbVFReDBLQjN1LWNEbWFiLTczODFpbHAtbGdHWGNqQWdKX29JWkFrX1NhTmFTTVZNd2o0UW1tWTRObklieDNOLW9yaGI3TmRKTzZ0bWRBd19hQjBVazRXZTM1RGNfU3U0SFU4TQ?oc=5"
-            },
-            {
-              "name": "Интерфакс",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kMy1taEVZczduaTlyd2tBbkdicWNlVkFjdVRxRHNjNndibDRma0NSSTUtU1NYTjQzdHVRSkNQT2h3djNIbkRZOHVKUzM4QdIBS0FVX3lxTE5WRlhFQVRaTmN0VVlXUHczQ19ER3dGOXNFQjRCYjQ1OGs4S0ZNSmJ5U2gwT3I2SE5aSTRhemM0RXNHYmZqRzY5MEg2MA?oc=5"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PWUs0ODU1c2hPc2Fkdjd4Q2c1M0c2eEx5bFRRZnYtSkk2MlNKNjFOdjhqVml3S0E1am9hYkRpUkY5UWtjRmxfdG00QkN4WjNFYVZBWVNUNzEzWVB4Q0dpeTJleWFQSE9OS0E?oc=5"
-            },
-            {
-              "name": "NEWS.am",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1lM0FiaE82bFFTd0ZiS2lZTlNCMkZCZHdLRlBfM1RULXNqcmtfUm5iSVpRYVExNlJJaWRndUNqMERYMTF4eXc?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T01:45:00+00:00"
-        },
-        {
-          "title": "В Непале признали погибшими почти 4 тысячи пропавших после наводнения. Среди пропавших - якутянин",
-          "summary": "В подборке публикаций: SakhaDay, Meduza, Интерфакс. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "SakhaDay",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRThOOGdMUUdGUUFZS0hmMko0bVE2bjVaWEtMV3JKUXlSZ2RRSzFSR2c0bHBGaVp1MHpCN2h2Vm1rU21ZOW5kTy1fSE5OYkJ1LXNJblk2MTI4ZHM4RTB3cS1CSG5rc3lWc1JmQ0JqenlhY3h3a05MZXVDNEJRclJDTU5SNDNaeEdQcUNRSzhFOHE5SlZYV2FBTTkzRkNWZ1pTY29ocGRPaDR3aWhpdGJpa0hrQ0NMY09DRjBEaDZhUUx1M1VRNklz0gHGAUFVX3lxTE9VazhjWl9odHdneVdWcUlmNGg4S21XRDA3eGdod19qSTN6LVl4WFlWY3c3b3JwUHBXam15VFRSbURsT0ZMTi1hN2dOMHBPOEtfZXZZdWdISmxDZzBhbXlBZlJUYjAzczdzMmNmOUl2RnNxX2tWR0VqWlp4dFkzRjZNajVwcHp4TF9XMUNJSS1sQVRaM2RkZkNoVzBRbGdlZEdVOXlBT2F5T3pmRDM2NHY3MG1VTmxmaHlCdHVHWWRJeHduUFRmdw?oc=5"
-            },
-            {
-              "name": "Meduza",
-              "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQUtyNXJGRWpDdjV0NHdEM3lOQUpaanB0R1B3RkE5RlI0Rk1manhIX0N2V1ZuXzZlT1dxeTA1NmFuTm16QzVBNTdwemc0T3g1bVRITmxuVFZyTlF3RjFUcmp2V2N6VWdJb2lRVUNZWC1ZYXhEZzhkSnRDTWRhYkxrSzJwN2tidW1uUnZtSnRyQVVWWlRFejhhNUdYNEJ1WXhoN01BSlMwRU5JX1RlMmowM2ZWMDc2NXRfRFFXbElfLXozaVItcExXcDNwVkdSY1k0eklPVGluUzFJV3lqWG5pc0NPd1RMTFFLNnEzQmdXNDdfTHVQUGJuanpld1ZITE9IZ3BBS1l6LUx3MmPSAZACQVVfeXFMTkEwenFoZ3BaMWJZWnVEaHFsYnhVOE5BUWNUWWVCWmRmV1JSYXlKWlNqUllmS2dQUnROU2NOSWNieGRNclRRQ01kTDNtUm5EbWFhWXFVaVIxVXpyV1VqS1BILUx5bTdXOUhCZ3lRNkpLWjI5MS1TUFBVa2d4M3BkbGUwLUN5LTRLQ2hENzF1RjNaNmF5ZGJ5U08wdFBnUGI3YmNFa0tjWE8wZlh3U0FZeTBpVXJzYm4xTlkxU0p5clFvR2VYU21iSm1McDZxRHdlUHdQdjRJU1hUT0NSMHNVcE1qeEJhZ1FVRHZWcTBOZkVXNDBNVnlpMm4tWVltdUxGdjV0SVdxUmdnZVUyMTU4R2I?oc=5"
-            },
-            {
-              "name": "Интерфакс",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tejA0N2ozaTl2R2t0TFltc0dTZ01IUWV0SUZzWTdCRGxvWFZPXzhiYnA4ZG5WS2Nvdll3N0Y1YWU1eFBsZHowWEQxN3QtUdIBS0FVX3lxTE00RzYxQ3FKdTM2bUtzY0NVanMxcV94dmZ1M1B3ZXVpMjhwVGRZUDRPRzBKOW5DcVZxYk55Sm9CYUlpSjVYcjZHeUZjMA?oc=5"
-            },
-            {
-              "name": "Эксперт",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVV2Y2JIc0tnbzRCSFdHRkg1M1V5WkhhTDZnakF0OHFTTkwzNkY3M2RJbXoyclBPOXdELWJ5SUtZdUFXOHdaNmRsNVpVQnhCd2owa3RTUGtUc0lKMTdWazZTaFY2WFJZclRlZUNtQ1ppdjBVUjVoMFBsRWlwSDk5cUZkSVFsNkVocmlrbVFiMGhlZ2pPRDZJQmVR?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T07:12:34+00:00"
-        },
-        {
-          "title": "Лукашенко ориентирует парламентариев Беларуси и Вьетнама активно содействовать углублению отношений",
-          "summary": "В подборке публикаций: СБ. Беларусь сегодня, RTVI, Официальный интернет-портал Президента Республики Беларусь. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "СБ. Беларусь сегодня",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdGZXOGNzc2k1ZjFleEdoX0dqdkcxdU9KVUNZUGU4SVpweHRfdmpnWHBzcFBlVDV5VnFtaTJwd0xBeVNTNXpGQmJsVVZKaXp0ZldGbGRGeXlKREl2MXZOZXhQd3BKa1ZjRGxCdHlUVUs5RzRJal93X2hvNXJjck1Pd2xTOXFwSFJOSk4taFVuRWhzSGtwSEFNYzBxaTJSUGx6QjAxRDA0UXJWYWxQMHo2UWlyV3hJXy1ETTQza0U3TUVrdjZPYlFkR0RnZmjSAdQBQVVfeXFMTm9WTDROQlR3N0pKSHBLUktGMGpVU1k4UTE2NzcyZnRFZUgyRnBjV0JOQXNWSG9vc2t1MFBTaThOZUE0SUt0NVIybVFSWnJ5Nmo1SjJkQWdWRU53cEJrbkY2ZXJRU3hLdWR2eWxvenZLT2ZEMGwyb25DOFFPcnNhdFlQRDd3ODVnYktMWjBTRE9OYjFncm1UUmZ1WkVQZDBqS1N6Y1I5UjBvREdiVGcwM09QZG1Nek9sd3pCcGFSVUpyeWMwZWtrRmgzRENxWG1OaHpBdjg?oc=5"
-            },
-            {
-              "name": "RTVI",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT19odDZLdll6RVFzdnlxMi00QjJPdW1hZWtwWTJrLWdsaGF5TXpCZGVSSW9EbXRidk9LQlFmdGtLbUU0NzRxbldKeUsxZG45bzhlWGdZdU9lRWdOeFJMSGdvVzVNejZSeEdLbXduWW01QS1HR3d3QThONzctNWZzb3FQMG1rVFZJLUEyYUhiLUtTNHpKeGhyVm1hMmtRaUpTcl9VSW5rOUhmUnZpSmFQanNvNlR3X0tkM1VMVFNFNTZFYUUy?oc=5"
-            },
-            {
-              "name": "Официальный интернет-портал Президента Республики Беларусь",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTdWZU5Vc3IzcHYtSUtaYXlLLTNsU2dQMWVqd21WWm45RVlKOGhEaDRlTXd0elhTM3NPYnBIdkgxeVd3OXBuaWlkM1BkdXhzSEExV0FtUUkyRjA3b2JsM2pFUV9kQWZKRFhBRUNidmRXaHZxSUdNV3FSM1lBZmNEYmNrdTJDekxVUUczQklzWExsZ05fOEMtdWJIcjhLZkRFVF82NC1iZU9Samo4c1NjTmRB?oc=5"
-            },
-            {
-              "name": "Onlíner",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wa2QxakwzWWY3S3c1X2FhNEtxMzZVaG9tX2J2d1p1dWVmcjh6SWZaODNKYkR6VTFZLXFtcEdMc09LcDNSaWxxd1JFdm5fcS1MQ0E2S1lqQTVSTXVObkM4NS1SN3F5QQ?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T04:20:10+00:00"
-        }
-      ],
-      "russia": [
-        {
-          "title": "Сирия отказалась признавать долги перед Россией",
-          "summary": "В подборке публикаций: tass_agency · Telegram, Ведомости, RTVI. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "tass_agency · Telegram",
-              "url": "https://t.me/tass_agency/408856"
-            },
-            {
-              "name": "Ведомости",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HNmNET2FQZnFYWkVINUUwOUZVdm9aM3RZbElLY0ZmRmljUzdqaHZtY0NUZTdtZVZ3blJRdnZabWotTWJKTjhxQ1RqY3Naa0FFT081VEpzVG8tenVZTHQ3Q0xFaDEtTUtsWXNIRUlHdFR3QnFLT09HQnNR?oc=5"
-            },
-            {
-              "name": "RTVI",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QOHplcFlIRDBDNmNnRnJHdmlZSHdoLWthZXhFVXQ0LUZmSDlqTnVZVmNTeXEtTTdYUDN1cV9udUZRMENacE16cTh6Z3FZbVctZEVXY0pWdlAzcVJuTWV4ODFlQ1NPREFvelE0LVdWWjZoQQ?oc=5"
-            },
-            {
-              "name": "Эксперт",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1IySjUzZmloaGlLalZCOUIzd1Z3RU1SRHN6dzhMamdwUmFzRFcyTmw1TmFoSWVTQkhDRkt1dW1rUnZETDNuZ1JWcGRSeGEtQjQ4dWM1NWlqZ1RhaTVNdzZ3QnFJTGJsTzRLZ3NPNFQ2Ui12ZC1YRFVtbHhHVXBSd2FsUk1kb202OG9RZmxlSkw5VU5fWFRnQw?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T08:21:54+00:00"
-        },
-        {
-          "title": "Пашинян рассказал о выборе Армении между ЕС и ЕАЭС",
-          "summary": "В подборке публикаций: kommersant · Telegram, Lenta News, Интерфакс. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "kommersant · Telegram",
-              "url": "https://t.me/kommersant/120944"
-            },
-            {
-              "name": "Lenta News",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU01mSmVxeXlibnd0Vzk2RjVURUcta2d5UVo3eGZ6aDV5anZLU2FzOXJPd2pKX0Z6OGFUeUJOSDNldVlOWFJGUkR5dTVLTi0wTm9oTDYydldaUk1TYnlNLXdhMVY2bHNNSFdpWXR3VVhSSGJqYlhDZnJCUVl3RFdJOTA3Zjl5TXM1NG1SQm5EUTlpSkHSAZgBQVVfeXFMTkNjX2RNWThWUmhqYmw3a0VZYjJiVTRYRlBXYlh2eUhVdjhlVXZYVzM3YlQxTzM0bV8zaktBS09nbmNRd2lqaGNEdkZQSjRUYm92aFloU3Z2WlRGLS10T0NSLXVsWXh6R2htWUpyQkloUjMxaWdobUtvTzVleWRNVk9zbW8wZjZHRFdOUUJwUUdLU2RjMjZ1RU0?oc=5"
-            },
-            {
-              "name": "Интерфакс",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52VVdSWTJoeFgxWGtJazRsV1hoYjBtVS15cENPSmNmR09uZk55VmNVVjR0MnpLcm15REhVb3k0bHdhVV9qb3dZZ0lqZFB2d9IBS0FVX3lxTFBxa2QtaE10MFlHS09LWm51b0pHX0lJVGhyaVBTTnhuakl4UWNWOHhjcjZYSHoySDlvb0xYUzVoSmt2dlk5UWR4ckU0dw?oc=5"
-            },
-            {
-              "name": "Эксперт",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOE0tMFQzWVNmOFNXQTdUU0RmZU9QQ1YtZ3VNTWdhT20zWFE5U2RDWmFLaTVZR29zRmpobU5LZmx6eTA2dzFJYklGbE9vUC1fT1RXT043b194M1pEN1ZJUHVIT2plSktKU1k2V3V3ZU5XX2ZmZkF1cU10XzdZWlNkX0diYlEyR0N4RGNoLWxTWGctU1NIRmlUcUJnM3RHazA?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T08:51:00+00:00"
-        },
-        {
-          "title": "В США задержали корреспондента Первого канала Михаила Акинченко",
-          "summary": "В подборке публикаций: tass_agency · Telegram, tass_agency · Telegram, tass_agency · Telegram. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "tass_agency · Telegram",
-              "url": "https://t.me/tass_agency/408864"
-            },
-            {
-              "name": "tass_agency · Telegram",
-              "url": "https://t.me/tass_agency/408863"
-            },
-            {
-              "name": "tass_agency · Telegram",
-              "url": "https://t.me/tass_agency/408862"
-            },
-            {
-              "name": "tass_agency · Telegram",
-              "url": "https://t.me/tass_agency/408861"
-            }
-          ],
-          "publishedAt": "2026-12-03T03:11:10+00:00"
-        },
-        {
-          "title": "Голикова заявила о готовности Калининградской области к возможной блокаде",
-          "summary": "В подборке публикаций: Новый Калининград.Ru Новости Калининграда, ВФокусе Mail, Интерфакс. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "Новый Калининград.Ru Новости Калининграда",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUWdTM3JubVlLQjBXUlc4R2F3cnFFZmNaQ0VJVEthMmlSR0F5Tkh0cDgwQUV6dGFONjJMUy1YRFVOMDR1cG4xTnRMQnVoQldINFVDOUx4dkRFN3ZvZmFGWFdBLVU2TUI1VTJJTmljMFE2dWNxWnIzcHRSdldlN0FZd1I5Z0lWT09sWGdQQ3ZTUElIcVZsVkVWa1JyUm81S0tlNGhHTXRJV3czZGpYUUhYeGxSX0pTek5fc3NKM0xFc182bUdqZWUtLU0zWXIwWUVVYkdIMTA5RQ?oc=5"
-            },
-            {
-              "name": "ВФокусе Mail",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWVhkcDd4OHBhUzQ2RGxUX3F3clBnSVd3Wk0yYkRnUlhLMmt5NnJzS0VjTHVidWNHbG9IWjBDc2pNSVhpbHNOeHNTcGNwYWd5NXFmZFZwMzlXWTV0RWZyb19jOGN3UzMtX1Z4cGF6bjBidXpIMzNtLVVaeGp4RFB5aWd5VzkzVUE3VDlTLWZBRFA3dlByYmRJZVhxazdqbXVwckN2ZXNUVUo3aU9jTmxLVDJrRndVNjBycXlNZlc5Q0dUZ3BEQkhR?oc=5"
-            },
-            {
-              "name": "Интерфакс",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FLXd5empfNUw5UWtYMnR5OWctZHJVVXNmSnM3TTF6a2JyS2xLdFZ6UDVKM0p4Mll6QzltQVZ0RWZKSFBEcl84Zm5tX3lYeGvSAUtBVV95cUxQWGtFZjlsckp5VHVnTDV3azlrNldRbHFIU1kzY01oR1pRV1dyQjNRcHpuLUdpSVJweGFwcEhIQ0dGU3JVbURsRkxwYTg?oc=5"
-            },
-            {
-              "name": "Радио Свобода",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGJ4OEkwcU83YzJVZWhIOXh4c1BQU3RXcUJWdFJkUzhqQkV0aXIxT0pjd0ZtN0NPZUswc20tVUVndXdEak1rN1Jzd3JtZlU0Mmk0NTRnYThYY2dWVWgzZHppZUJ5NWZvaXNDb0FmZXBHVDFNMncwT1Bzemk5UFRzYWFwSXU4amc4dTkxTnpfUGk1N0JCVGI0cjJTRUlxSXozMHBaOUE5MUhHZTNy0gGvAUFVX3lxTE8xcjVlUkdqb0ZiOHktTTFWTGtGcFBSbXVLS0xSUUpMUlFqM1UtOVR3TF9NbGpPaXlQZ1NuYThZbmc1YVJRMGRFZ1BRZTlVZGVMZzZrUHBxa0czYS1uWXdVWVhrV1JaNEg2UkZFR25TVkdNeDVNOFpINGZaOFhTblh1QUJVSl9xUlB1QXY5TkdHYkFMYzJWVi1xTEZ2bEI4c3dmQV9pRktWTXk5RGc1SVk?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T07:31:44+00:00"
-        },
-        {
-          "title": "Что Пашинян рассказал об итогах переговоров с Путиным по ЕАЭС и базе в Гюмри",
-          "summary": "В подборке публикаций: Ведомости, Президент России, BBC. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "Ведомости",
-              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMDVtUVNBOVRuUmx1dWxVWmd1SjFMN19SWFdELW5uV2w5MVVXVFBwVlFhdTdzeHhybXdfR0lhcUhnZTVqRXhkYndHTUUwUmZwNGZGSlBNMjZZcHgzRWRhbTJuYXJEQnlXdmxaelZqS1doLWctR2xyVlBOTFkxczZxMTAwWlRDcklaZlk0?oc=5"
-            },
-            {
-              "name": "Президент России",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nYXpSNDFjQVhrZ0x2dzFQVUkyREh6Y3IxTnNobjdfc1VJVWhVLVMwZ20zX1RGb1lqdjN4Zl9wc21yWXhvVUNMdXFPZVAzdVR5Z0J5NTd6b2g?oc=5"
-            },
-            {
-              "name": "BBC",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RcU9tcWp1WVBTRkpFYkxwbkE3RHRxT2JadjRMTFlURG5zYjNFbFp4V3BOUXA5d2RVVlFhc1VNNlJ4VTdZN1kxZDU1RmhPTy1HbHM1c0RKa25Na1VmNXg1T1pJYU4?oc=5"
-            },
-            {
-              "name": "Forbes.ru",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkNlc056UXVDaURuQ1MzejExMDJucnVKelRWUHNJLWxCSEZfajcySzZ5MGZhek10NVFZX3hZRmZROG5HbEI1OERHZWJlTXFlYlBwWHFrdHQ0dUlpa21qWnBHU09EWnlsTE4tZks3aGEtZldFZzFxYllVazZLMElvYldPSHJwY0Y0TVNwZFpjZDJZZFBjVjRsZU9BcXdYRXJVR19ES2cwaTU4RG15Q2ttT1Itdw?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-03T09:20:33+00:00"
-        }
-      ],
-      "telegram": [
-        {
-          "name": "tass_agency · Telegram",
-          "url": "https://t.me/tass_agency/408864",
-          "publishedAt": "2026-12-03T13:24:41+00:00",
-          "title": "В Москве возмущены учиненным в США допросом супруги задержанного корреспондента Первого канала с угрозами депортации в кратчайшие сроки,…"
-        },
-        {
-          "name": "kommersant · Telegram",
-          "url": "https://t.me/kommersant/120947",
-          "publishedAt": "2026-12-03T13:23:44+00:00",
-          "title": "СПЧ обратился в ООН, ОБСЕ и Международную федерацию журналистов в связи с задержанием в США корреспондента «Первого канала»…"
-        },
-        {
-          "name": "tass_agency · Telegram",
-          "url": "https://t.me/tass_agency/408863",
-          "publishedAt": "2026-12-03T13:23:30+00:00",
-          "title": "Корреспондента Первого канала в США задержали возле места его проживания, его автомобиль конфисковали, заявила Мария Захарова.…"
-        },
-        {
-          "name": "rbc_news · Telegram",
-          "url": "https://t.me/rbc_news/161986",
-          "publishedAt": "2026-12-03T13:15:44+00:00",
-          "title": "Главный юрист Nvidia Тим Тетер дал показания на закрытых слушаниях в конгрессе, противоречащие заявлениям главы компании Дженсена Хуанга.…"
-        },
-        {
-          "name": "kommersant · Telegram",
-          "url": "https://t.me/kommersant/120946",
-          "publishedAt": "2026-12-03T13:10:59+00:00",
-          "title": "Министры стран Евросоюза договорились усилить проверки заявлений россиян на получение виз и ужесточить ограничения на поездки , которые…"
-        },
-        {
-          "name": "rbc_news · Telegram",
-          "url": "https://t.me/rbc_news/161985",
-          "publishedAt": "2026-12-03T13:00:08+00:00",
-          "title": "❗️ Министры стран Евросоюза договорились ужесточить ограничения на поездки россиян в ЕС, не являющиеся необходимыми. Об этом заявил…"
-        }
-      ],
-      "telegramStatus": {
-        "checked": 58,
-        "unavailable": []
-      }
-    },
-    {
       "date": "2026-12-04",
       "releaseAt": "2026-12-04T20:00:00+03:00",
       "updatedAt": "2026-12-04T08:37:21.121113+00:00",
@@ -1454,6 +1161,299 @@
       ],
       "telegramStatus": {
         "checked": 54,
+        "unavailable": []
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "releaseAt": "2026-12-08T20:00:00+03:00",
+      "updatedAt": "2026-12-08T06:05:56.458422+00:00",
+      "prepared": true,
+      "note": "Автоматическая подборка русскоязычных СМИ. Telegram отмечен прямыми ссылками; свежие посты каналов доступны ниже. Рейтинг отражает освещение темы, а не число репостов.",
+      "world": [
+        {
+          "title": "Президент США подтвердил, что денег на помощь Украине после шатдауна не будет",
+          "summary": "В подборке публикаций: kommersant · Telegram, rbc_news · Telegram, Интерфакс. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "kommersant · Telegram",
+              "url": "https://t.me/kommersant/121178"
+            },
+            {
+              "name": "rbc_news · Telegram",
+              "url": "https://t.me/rbc_news/162217"
+            },
+            {
+              "name": "Интерфакс",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NVWpuT0owWHlKZHBkRWt4dENDRVFuRWN2QUlsQ2NiUFNwWG5ZcERKQ0NwZkw3TEhkbW5XUUw5QUtZazZXNDJGMU05S1hMUdIBS0FVX3lxTFBaRWkwY0xieE9sYjdCZ0tRQVllZU8tLTljOXl0WUROTWtOVFVVZjZLakNMV3E3cHNScXR3bU9SUXFRMk1SdGVXS1Q5WQ?oc=5"
+            },
+            {
+              "name": "Meduza",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFBmR1Q4N0x2cUdJZmdPZ2NaTGpSQlNENEc0aUtLWkRnVmQtYXViNjY0YmtMVzNDVi1WbzNTNG5xNDJDTEx0M1p4cG1yT3RIbFZwLVd5UzV2UlJhSDVwS0lKbWlDLW1vcmlmM3VzZWZxVHRZcDZIOVVPMVE5a3JQb09qZHVIc0lYTTMtOEVYTV85ZkhCV1ptdm9TTDk4ZHFPXy1wV1ZjTdIBrAFBVV95cUxQME5jT09BZS1GRnZFY19fQl96TUxPLWlCeWVBUjh5OThTNXVUMTdmclNsMFJkMDZGT21YMm9kZWVjVWlNZjkwVmw0eHZGSFVvRVVvUkctdVNkRW1SUEo0SXFtdmUzTDdmYklpNGR2SlJ4R3lKbUJhTU1CTGJvcWxIMG83MThKUEpvUjRvaXRXY2FRejJHVFFjSzR6aExIMkR6LUhnYjVVWmF1ZDR0?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-08T02:00:00+00:00"
+        },
+        {
+          "title": "Дмитриев заявил о перспективах Зигмунда войти в историю на выборах в Саксонии-Анхальте",
+          "summary": "В подборке публикаций: Lenta News, DW.com, The Insider. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "Lenta News",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3pkeDZMNkI5eFpldzY4ZDVCUmR2YW1mV1FzZ2Y5aks0amh2U21NZ0ZMSVBhWldhbXlhTUpxSjBUNmtsYmk2dFVrWVNEemdJcU1kX2JYZk04WnRQUzJTSGw3cWsxcUVFSDBETlFuamJSek9aT2R3Z2RwcWxuZy1rN2lycWo0ZWktaVQxTUxQVm1DQ21OYi1Rd9IBngFBVV95cUxORVZSSDk5aXpLS1lDUDA2ZnBLLWNidkQwaHJlQmxHMktZN0xSQTdyUGk2WE5yM2ZfRVB5cFFOSzhZNEdoUTBaN2Q0SWpqSVpxMTRwRmdGdUFoM3BZaDd3UHpFb3J0dWhfaGVPVWdKNmlkRG55WW9HWjVtdU9ZTkh5a1pxNlZIQkl6V3VVWnhvMGtfWG5zUmUwSW1wOGtfQQ?oc=5"
+            },
+            {
+              "name": "DW.com",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQTNOenVCV3N3TDZ6YVRpQkpKdkdldWdHeHZXSGNOQzZyb2pVUlBNVDNVMXVnajQ4SWhNMER6T012MXNqdWNFMUpHdlExU3VrcjZ5TXdGU0U4Z1lBU2t4Y0w1NmZNMkJWSGZfS3c1R3NtcXNNRXZFZjNyZGRUOHVMNzNlQ0NfR1V1Z0ZOWGN0MU1DaTQyZHFDclU5QVDSAZwBQVVfeXFMTUNEdUJTUVBLOEZrQUNmcjMtSjM0VG0wU19UbkFZZ3l1THBkcllrSnFjWGtHTW9vdmlCTG5VcGpHdERiZHJLcEFrSnFBOGJVdTBWSmlBNlJKTVFEU1NtY1N6dzRuWk5ta3BxeDJVMzZETm9xX0tSamk3NGxJMFNiWU02MFhYcGp5Y29YQko3WnNQdmhxUHFqYUpYcWlY?oc=5"
+            },
+            {
+              "name": "The Insider",
+              "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBUY3pDX01TeW1FRWJlVElFNDduSFZNUTcxNnpnWmZKZGZldmJYcjJZcFpKaTlEV1FBRHVHa0V0VG1UOGc?oc=5"
+            },
+            {
+              "name": "RTVI",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjJEd254X3lJbmlkRWNHU0RQb2RyOWM2ZmhsYXMyV2duN3hxWklpODVNS3pLZmpMM1dNckFyNm8yV0dNMmNWWkVHUzJ6bGFxUGIyY3dTXzNmemY3LXR1MVRiQVAwSDJ2aFRZUEx1X1oxVEItVGZfVEM0c3BiQ0paMnFSakVIcGRhajhXYkVQQ2c2S2s5cXdQQ3JPNlVBVmJ3aldnSzY5dGRtVl9zV3c?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-07T18:37:00+00:00"
+        },
+        {
+          "title": "Заключенная переоделась в вещи 15-летней дочери и сбежала из тюрьмы",
+          "summary": "В подборке публикаций: Lenta News, BBC, ВФокусе Mail. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "Lenta News",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1hzRE1Xb3dDWjRiOEFVUXRkODFoZW5TM0FTbkRFWkw5UVhKTFcxdjJnUFM5aVdzTUlIazh4ZTNSRHQ2VmpZOEtnejQxdnY3OVdsVXF4V1dHYnVaWEdFMFAxRWdpWmJqZWhoTjV5ZW1rYmh6QVRRR1Q0NGNxOW1Oam9XTEtFbnljeTRKNWtZMnAySkZGZnBwbmxXMFZUdWdJWHZxRWJ3T0Z0UUlqNXfSAbMBQVVfeXFMT1EteXlweHRBcEV4MThTWXBTUHN0NkpzQ1lmY0ZxM1ZaX25vV2c4QkhJckthS2N6TEdUM3VmbzVHbUN6RWpvd3VjMEhtcDdEY3pPeTJ1M2pyNTFhTUxRYjhiSFV2S3hsSmdxZTQxUUpyMlF6dDJhZ0RIdjV4LV9vb3pzeG5MeXZweDQtY3lvQllaVDRJTGY1R0M3dXZUbUlEaFFDeDhFQjNuWko2Y0cwV3lTSGs?oc=5"
+            },
+            {
+              "name": "BBC",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yeEdPXzhXaFB0Q2JPcXdKa0QzSDdJVlF5MnpzQ2drYjJPWW9HVkx4d2U5eWhTWmR3Z2s0ZUgxNnBSVEFhT2VOcmRzQkFfX2hZU0owd0g4clJmQjJoaTBJ0gFkQVVfeXFMUGhZS28wbFk3Uk1SR3ZmQWVYazRmZGlKczgxNzVQVmFVSFE3RjByWWZpYWNPVGxsc3JCSkk3THpxanhNVlFjbUxLanNlLWdBbnZackVUb1NhMUNaa0sxRkFwWW4wNQ?oc=5"
+            },
+            {
+              "name": "ВФокусе Mail",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbE0wbWR4aHprYVdLd3FYUGI1QnFFOE9vbU1jWHdVb2lyRTdRbzdPbzNOY1pvY1RKNnNaRTVwbnRTYUtzWUp5Njg1eVluRjZxXzdYcndOZE9LZ0hfaG1XVk9jOTZPNTlaak1Kdk40ZHFjLVA5amFDQXpFaHNtVHpGWnFzM2xLQlJ1bXd0bzdRSUlfeVRmS2tnbnl3dWhVb0RFakpucVJB?oc=5"
+            },
+            {
+              "name": "Сноб",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUXcxMnduRzNNOGVZOWhxNzRROVJKcllnbFg2QUllVVh1U2pacmx5X1A3NXBUdk9lenBTcDR4YnRUaG1ub0I2MDZUZE1pdEtaMnlqZXZmbFV6a3R1WnZHaXhENHl4WHZXSU1sdlhmYlRhWURhSTBFRnlTUTltckt6T1Nub0RYS3VmVjF3X1lB0gFCQVVfeXFMTnRnRDcwSGdtUEwxOW1jcjNvaWhnVGFvN2s1Z1hRWFc2Rjdkc3dLZ3hDZ2JGVmJfcnhkS3N6NVhfLVFR?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-08T04:30:55+00:00"
+        },
+        {
+          "title": "Глава Минфина США: Иран потеряет все деньги от нефти до конца года",
+          "summary": "В подборке публикаций: EADaily, Интерфакс, RTVI. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "EADaily",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmR5bXlrTzlXZkdKMWV5MzBVYkRCWVBSakJ2ZlZ2OVFDMG1jY212SUV2OVdQWG5iMGRDbkl6UGFkRXhIUDliWGs5TjJkQnREUG96NmZEczU2OUMxTUxna2ZMb3FVZVNOb08xWDBCeUM2bkVWQ1BUMEwxczVaWjVJanFCNVdzNXV4VUY5VkZnVXVxRmFJT2lHdTI1SU9FOXFtRFU1LTNKeVjSAawBQVVfeXFMUDJ1ZFEzQmlQRDhNd3MwSjJ0YWxWTzZ2ZHQyWVRKeWcySXZoUUVmanZmRkNyTGJ1NW5aZE93TzBrR2pwdUYwUVF4MUZpV01aenpZWHRnU294YXJROUNPWHdMRmFfbUJ4SHVvYnVkRURnRG4xdGlLc1FCWS1aSkRLZk0tTFFQR041d2lnbkpnWWR0NTRybHVvNGNQTDMxWl9NUVZPaU11NWkxdzhBYg?oc=5"
+            },
+            {
+              "name": "Интерфакс",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ac2F5dEFaSXBYZUtzMU5CMlN3VmhrbmJUQXNjdkhsTkZ0Z3JKNDJnaU1tMk5MR09tcGFKUmdKdklkQjA4X0c4SUc4bEFFQdIBS0FVX3lxTFBoWV9UVHY1Z0d3S0pyMlcwZS1NdE9zdm9GVEZycmFEVFJHV0JuZnNhT2pUOVpBZDJsN2hoNVRmQ0dWWkNmS3ZYcXZJOA?oc=5"
+            },
+            {
+              "name": "RTVI",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWlBYejdNcUdhVmljWDVBcHQ3QTRDMGJiOWpqQ28xbm9sMG9JaUhYcmVOUmtyU05NeFlfcnZOUzRBc0M0ZmZPa0RCYkdEak9jUWE2RGZ4MV96UGhVbzQxd3JINVhsQjVpLUdkZFhLelJxMzlFNHU5dkRzV2w3UVhnQXVn?oc=5"
+            },
+            {
+              "name": "Независимая газета",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVdnF1TGpBRHp5YldWTHhGZEVmWXgySnh4YnFNSmMyMzVHQWR3N3pYU3FBeHZRQkYyMnJyV0UxM21oMlFVekVPbWRCNVQ2VGNWT1pLYTljQjhRTFNiNE9PTA?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-08T01:00:00+00:00"
+        },
+        {
+          "title": "Что происходит с нефтью 7 декабря 2026 года: как торгуется нефть марок Brent и WTI в этот день",
+          "summary": "В подборке публикаций: Финансы Mail, Инвест-Форсайт, Investing.com. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "Финансы Mail",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdEVUU2FVRVJKbV9OS3BkVS1qUVNRajlHbzFGUEJGQWFPNllnYWZXUF90VC1naExVSTFOTzh0WmhUQUxLek00Z2piQ0NuajViNnN4eHVBTWh2LVR6TkEwWk1uSU1xNmczODQ0WmNHWVhVZWttVmtabWxRYTZrR3VOQzFScncyTUp1Y292Ykh4NjFhU3prX2oyTDlzSW5ESVBRZWJmZw?oc=5"
+            },
+            {
+              "name": "Инвест-Форсайт",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wY3N1RjJzbUU4clEwbzZUdF9Xa3hsYXg3NGZrVzlHa2VWc2xTQ1RnajdBQzVEMXdJdk9CVFM4MWtwaGowcGpGSDI3MEhxUElkN2g0SUFtMjJDcTVsTVFN?oc=5"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RdUdxR0NadlYyNWJJLUdKU3YxN1RqcGtRdUVDV2o1RFlHaTRZNUpqYjJTaXdDZVVWclRLdXFmMjExOTF2a19HeFdHTHZwNXVGZlo5ejBDSDhuQWl1VW1oeFMzLW5DblFzOFdzRG1jdw?oc=5"
+            },
+            {
+              "name": "Ведомости",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQ241ZHhPSldIS0ZBWW95MDRETFc1cExTQnhvdnM4WEk5SG5sQ2FDLTljM0UyZjF5N3p3SXNWcjI5MEMydXlkaW9GNDNrU0dQa0hkc3JSd3VHTFd3M0FDOEtmRExuSnRJNkE1Tzl0dUxBWGRCc2hUQjhTd2gzRjg?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-07T07:06:24+00:00"
+        }
+      ],
+      "russia": [
+        {
+          "title": "Путин разрешил «Глобал девелопмент» приобрести акции дочки ING Bank",
+          "summary": "В подборке публикаций: tass_agency · Telegram, kommersant · Telegram, Ведомости. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "tass_agency · Telegram",
+              "url": "https://t.me/tass_agency/409472"
+            },
+            {
+              "name": "kommersant · Telegram",
+              "url": "https://t.me/kommersant/121179"
+            },
+            {
+              "name": "Ведомости",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdUpsZzdMZDFsYUZuM3hiZklkOHp4RU1iQUdFTzVaRGxMeWJiZ2l1Vmo1NjAxOTl4cG10LUVpSm43Rkw1aDZocUJ0SC0taXRvZEhWX25tRkliczBNaGc0Q2JvTEFHWjlkMkdLYUFfZUVBTDZmMVNGdGRFdVNFQQ?oc=5"
+            },
+            {
+              "name": "Интерфакс",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3c1hkUWVqZGJGZWVmTEQ0VkdrQ0xMYUhZU3BDaGJOXzcyMTg1YjZsUUYwS0hyMTluaUpyNmczS0lhNE81TUdRMmRQSkdTcjgzblHSAUtBVV95cUxNU0Vib0JjYno1cm83cTE5LWp6QVlRZkpvVGRValJUQjE5b1JCTEF2NThJa1ZNZUk2VnB6UEJKaXNPT01GOUVEcTB1ckU?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-07T19:56:13+00:00"
+        },
+        {
+          "title": "В Минобороны заявили об изменении тактики армии РФ в 2027 году",
+          "summary": "В подборке публикаций: URA.RU, rosbalt.ru, Ведомости. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "URA.RU",
+              "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSdjA5Y0pieUNkOHBhMDJoUDFsNXZJa2FITk5NcTBQN0F0dFl2bHk5bms3cW9MOFpsYTNyMW9seXljQ0pSOWtB?oc=5"
+            },
+            {
+              "name": "rosbalt.ru",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXNqOWRHVGo2NjllWWlLUF9oblN4OGZaY3ZUbGFkb2MzWWtCWWMtUnAxdzdGRDBXQ3FmZXIwX2YybmtOZHltbXE4N0VGWHQ1d25NV1F2dnhvdTNtRHhiWFpRV3h5dnRDejRhY3RDMVRjYlRzU2RDcE9VYkY0MXJmZ3FHVXRHTmVuRV9pS1l2WXNQS19Tc0UxN01aajRxQUQ4Sjk0cw?oc=5"
+            },
+            {
+              "name": "Ведомости",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ2NSamV3TTJPaG1jUDV3VTY4Tmdvcl82bERKNGRST0NubUN3aFJhZjNTMEVMaGNGTXJhVVpUVUJlcUNYWlowTy1QMFpTd1g3VmxUOEdWN1p5S2FkMzdhYWhnS0VQQnNUQlkzWHJ5UmwzUFNuYkRLTmNCblRHNnBwMlhwUDZEeDhBdmwzMQ?oc=5"
+            },
+            {
+              "name": "Национальная Служба Новостей",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QYktvZjU3U19CTGFPLUJUOEhTRHBVSFNvVjQxWHZMZ3VDaG5iWkV5MENfWXhpd2ZVTGVFcWE4a3d2bmZaV3ZRUkhWVGMzdjRVQnBnSlM5dTVieWZfdjRVanVfeEJhNEdkNFFoSTUyZ19RaXZlT0VnatIBfkFVX3lxTE9Vblc2V2MzRDlFWkN6WF9iaUFSSTUycDhPNkdhSmtOTkx4LTlEOXhwcUlBMmRiWEhwczF6anRqSTA5c3RraTFfdFVTZWdYeVp2MXlpWFlpbFhreXJoNWlWZi1ZOE9TM0tmUWttcEw0OHFrNnN2WUxycjROQUtEUQ?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-07T19:14:00+00:00"
+        },
+        {
+          "title": "Парковка вдоль улиц Владивостока сегодня остаётся платной, несмотря на сугробы",
+          "summary": "В подборке публикаций: Новости Владивостока на VL.ru, versia.ru, vostokmedia.com. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "Новости Владивостока на VL.ru",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2VFhKTmUtaFZaa0EyQTR6SExCQ3RkTUZNNU0zeUR0ekVHcDJxSmFJcnE0RWdCZGRaVUJoU2RHcHN3bWRNMHB2bVJmLWVJcGdkMjRmSWtkSjE?oc=5"
+            },
+            {
+              "name": "versia.ru",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hcnJjMUtCQTQ2cjhhTWV3U0E2T0p1Y3d2OWRTRDlJUDNyMDRvUnlvdlpLT3J3eUFSZWRTTzk3ekN0NXNkZzh0MWtraVI2ME1kUmRBSlpDUGxvbXhVaEFhN2JmR3Q5WnRLNU5KU1ozUGRaZksydUJmNFl30gF_QVVfeXFMTTdrczZPd1c3eTE3Q1FHVngxNGhaYk5CTjUtbTV2eUxwOVdmdUpyc2hmTFBIbmFuWEMyY3ZlV2IxRHhLOGtHYVNuYjR4a1B6ZFJyUHBnc3F1OTgtemdSTU93ZWRlX3l4MzFzcktWZFBsOVVUdkQwZ09VaXJ1MFFqUQ?oc=5"
+            },
+            {
+              "name": "vostokmedia.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONFZhVUJyYW9hM2Z4T2dFcU5QUXhveTh1aFhBSFR2QU4wSFJENUlZVmRacmc5aVpUaFV2Q3lkZmUzMGJXbVZ4bWdtU0lFemJTODBOcllvUWczTnY0Uy1pM1dNTGFGSTRYMzhDa3pCZUpISFYzeE9ZYTJzSEEzSXRDS01fQWgwWXlTSFQ2UmZNclhHOXhDNjNjNWVIeVFNR1pUMXh4ZkFSTGhOZUF4SjBmVHFMZW1TdTRkN2ktWFVFaw?oc=5"
+            },
+            {
+              "name": "Погода Mail",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxZXlhWmZNcnFyVnZKbW1waGtwUW5FN01HVmhfVXdkVWRuQnlIRHF1bGdjWXpWV0xCc0hQaGgxVEhfX2k5X2dZQW1mME5Fdw?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-08T01:34:00+00:00"
+        },
+        {
+          "title": "Кремль о прямой линии: Путину каждый день передают «массивный кирпич» вопросов",
+          "summary": "В подборке публикаций: БИЗНЕС Online — Новости Казани, Интерфакс, Президент России. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "БИЗНЕС Online — Новости Казани",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwNC1aWmFuNi1NY1dXVWZYeGM0aF9aVW9CbkoyVjZzczU2MDF1SmxCbjJwd3RQNVQ5WW92eHBQM3puNWFvUXdXSE5WRU1MaEVfcnRHbNIBU0FVX3lxTE9RNFByRW5mV3ZoMWJPZGVabDRCZG1nd3F2Vm15M3hjbEtIMGRnYTBTTl85QVlnVjRvOTNVZ1p6aUtxUk54WkxXaEtxcmd6em9zMTBZ?oc=5"
+            },
+            {
+              "name": "Интерфакс",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkd3R2VWEzRVkzczhjNmp2TTRaRm1SZlowQWZ3TURFdm4xdnJGWFhUMFpOTjRjQTFQWnhSekFzU2IwaWxkUG52U0VIaWpZODjSAUtBVV95cUxNUkI2Nk1FTU1WQXBxdGtkNDVTMklLbUkzTjFmX3JCRE1fUDdZQml0X2x4Y0E1NGhRZEJ6ek5teGN6N2pvd21hSldXT0E?oc=5"
+            },
+            {
+              "name": "Президент России",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yRGM3QXVKQl9keEUwSVVJTEZpei1OcmYwQ3A3VWRoVFZkSlJGUlNMcHItMUNnYm9iNkV5SjlYdDI1OEp6cmJfeVYyaFRLSXN4dm4xejZ5VkhlTl9BTVprb0pQS1ZzZk0?oc=5"
+            },
+            {
+              "name": "Эксперт",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcElBaWhEbk5tZ1NDVXFuODJiNllKM0pXSWVaVXZ1dm81YkpKMzVpaHJXdVNpTXFpYmhmSDN1Y0ZuT0xQSEtSQXNjdENoQldmSHJIQjJNZUl0cjhBRkdUR1k5UHdJcTJ3QnVMbW1QUjhqSi1teU1xOXFITzcxV01yMlhGbll5WnJmRFdmdQ?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-07T10:53:00+00:00"
+        },
+        {
+          "title": "Над Уралом сбили десятки беспилотников",
+          "summary": "В подборке публикаций: URA.RU, Ведомости, Интерфакс. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "URA.RU",
+              "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1FR3M2dVg0cExWekxpVG1hWk1MVEttaURLTWd4dGNjQWx2bE9icEsxRmR6MXdIX1FrRU1oSm9jMmhGd282UVNZ?oc=5"
+            },
+            {
+              "name": "Ведомости",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQmpQVXZ0cS1KaEtpN0lPNDJ0MkVuQkFlU0NBOThJX1ViOGU0LVBJeENLQ1BPODA4YmQ1MU41VER2TnRtNXU1TmU0N2RQbGVvSEdkc2xRNHlMUVBBVmIxZHhCX3hZMVdmQ1R3ZXJ6ZmZMTXVaU0U5X2pNZEtUeG1OWQ?oc=5"
+            },
+            {
+              "name": "Интерфакс",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BZFFfSmg3Um44eUgwbWJ4ci1VVXdvQ0laRXhwMzg0cFFMNFI3M2RPQ05kNllEaU5BdUJLbEdmUjJ6UVhSQWZkcTRUejNUTnPSAUtBVV95cUxQMlZra0Nya1ZBOGlmcktXSWJ3SU5BaHg2UXJSME1kcEZJZ3gzbHpHM0dVRkdrUDZWd25jMzNPbmVFeUxIY1dkWWI0SGM?oc=5"
+            },
+            {
+              "name": "Новости Саратова и Саратовской области",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlZtbC1uQ0RnQzNBdmdrWWh4OEwzUXhzc0Z1Q1U5dFhxQllfUW9RYUNGbUJQYWNJTDlkT0kwWTZNWFhnc1daUlNDelZYcF9zSmtjX0pMQmRmNDdEcXFzU0x2U21ndnRKSHVJdHhZM3JmRGtmU2pRWF8zZWdpYjFxMjl6UTY1TmU5c1dUUFBOMEhkZE5kUjk2ZGhqOXN4clZtOEtSY0FGTUtHam5zektvQWFGQWVyZw?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-07T17:47:00+00:00"
+        }
+      ],
+      "telegram": [
+        {
+          "name": "rbc_news · Telegram",
+          "url": "https://t.me/rbc_news/162230",
+          "publishedAt": "2026-12-08T06:00:16+00:00",
+          "title": "◻️ ◻️ ◻️ Главные новости — в утреннем выпуске на телеканале РБК: ▪️ 0:00-0:30 — Последствия снегопада во…"
+        },
+        {
+          "name": "tass_agency · Telegram",
+          "url": "https://t.me/tass_agency/409476",
+          "publishedAt": "2026-12-08T05:51:39+00:00",
+          "title": "Фейковое видео с изображением губернатора Владимирской области Авдеева об атаке БПЛА в Нижегородской области распространяется в интернете. Оно…"
+        },
+        {
+          "name": "rbc_news · Telegram",
+          "url": "https://t.me/rbc_news/162229",
+          "publishedAt": "2026-12-08T05:49:22+00:00",
+          "title": "◻️ ◻️ ◻️ ◻️ Присутствие войск НАТО в восточных странах альянса не будет предметом переговоров по урегулированию конфликта…"
+        },
+        {
+          "name": "kommersant · Telegram",
+          "url": "https://t.me/kommersant/121197",
+          "publishedAt": "2026-12-08T05:45:01+00:00",
+          "title": "🗞 🗞 🗞 🗞 Как стало известно «Ъ», главе Корпорации развития Новосибирской области Александру Зырянову предъявили новое обвинение.…"
+        },
+        {
+          "name": "kommersant · Telegram",
+          "url": "https://t.me/kommersant/121196",
+          "publishedAt": "2026-12-08T05:37:25+00:00",
+          "title": "Силы ПВО сбили за ночь над регионами России 59 БПЛА, сообщили в Минобороны. ✔ Подписывайтесь на «Ъ» в…"
+        },
+        {
+          "name": "tass_agency · Telegram",
+          "url": "https://t.me/tass_agency/409475",
+          "publishedAt": "2026-12-08T05:36:30+00:00",
+          "title": "🚨 За ночь над регионами РФ сбиты 59 украинских БПЛА, сообщает Минобороны.…"
+        }
+      ],
+      "telegramStatus": {
+        "checked": 58,
         "unavailable": []
       }
     }
