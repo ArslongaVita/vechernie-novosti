@@ -1,277 +1,293 @@
 {
-  "date": "2026-12-15",
-  "releaseAt": "2026-12-15T20:00:00+03:00",
-  "updatedAt": "2026-12-14T22:39:20.558816+00:00",
+  "date": "2026-12-16",
+  "releaseAt": "2026-12-16T20:00:00+03:00",
+  "updatedAt": "2026-12-16T15:58:36.134088+00:00",
   "prepared": true,
   "note": "Автоматическая подборка русскоязычных СМИ. Telegram отмечен прямыми ссылками; свежие посты каналов доступны ниже. Рейтинг отражает освещение темы, а не число репостов.",
   "world": [
     {
-      "title": "Президент Бразилии назвал недостающую на саммите G20 страну",
-      "summary": "В подборке публикаций: Lenta News, ВФокусе Mail, ВТамбове. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "Lenta News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZEloMU1rRHpvS1BtakFlRDFsSVVWZjZOUWpPQ1lpaGZYVjE4Y0tISVFVeUlMa3lIOFlXY0dFcDBTVXZmbGo5enRrLTFVNjhsZVVjOElkVVdZYWxEa0plV2hnX2ZYT29XVy1TMlJNdWE5aVRCemFmSzU1RlltSnBlRzlab3BqSkhXYk5LODFldEtHanI3cnVJNFFFWllXRGUw0gGmAUFVX3lxTE4zWkQxNUxlal9ob212eGFKRnJxOWxRM1FvMHJsZV9RWGcyelpyaW8zN1FtdXJJdU5ySmFVWHZtaEY0b3hLUFNqX2l2d1BMSnQyRUF1TTVxUW16WGRmT2IwcTNJaWpVTHZQSWs2VDBBOWhHdDBoc0RDcEotZXFOWHpxb1hkQUhRN3VDUjNWaGEycS04TWs4SWFyTFlSU1BaWlVwOU54TlE?oc=5"
-        },
-        {
-          "name": "ВФокусе Mail",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkZpNXdHTkhwUS1BTnpvQ3ZocW9DV0swWlhuZVk3bjdwMjVfY21iZ3U3dTEyam5hcUgyczJiWVQwbEhpZVNYcWpzMkZUVUxGbkJweUJVb3EtRWlqZk1iZzRqTDljblVLd010dTUxVEFyaVdiVDhjT1ZCcWhLQ1JEVUwwTlhEbU4zQkI0Mm42amU?oc=5"
-        },
-        {
-          "name": "ВТамбове",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbElWRDUwSTYwVVBXVVFHZUZqYkgtWFZoUmxxcWw3dk9FdmVWZUNoRHllc2pNaDE3dGtBYTQ3NnVxV09wYjAxV2RNYnRkeFRBOXJ3am11YnlJVkswMXRoMWFqNFVWOVNSSlluY01JaGFiNmM5bzh3SHZhZlplaVRiUUJ3RjRuRFhwa3k2cW01bzFKVU8zQXJvWjJpb1NSaDJ6SThnYmcwLU1rQXltVVRxU2hNcmxBUUpxQldGdUFZSFBTbU40TkdCY3lSWWlPZw?oc=5"
-        },
-        {
-          "name": "Свободный взгляд",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb1lpaUwzdUltYnZfa21MTUJfNl9jSVA1d21PNmlYeEI5bkNaOUJteHNGcjlzVTJZWmZtMHNnN0pXNVVROXZoRGp0OFNzVFNmdFpXbDN5SnJXVklkdm1waG5jQVhYYm45OHZ2SUVuejR2SURlVXNfWms5TlptRjNON1VJdWNEUkE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T19:10:00+00:00"
-    },
-    {
-      "title": "Трамп заявил о нефтяной сделке с Китаем",
-      "summary": "В подборке публикаций: ProFinance, ВФокусе Mail, Финам. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "ProFinance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTWEya2J0MVhKM0Y2NnR6WG5YSHgxbFM3M0ZXRXJJbl8tRW5Uel9xWFZtSEg4NEQyZkhLc3BDZlFmUE9vZ1E5RmlhdTFjVzFXQ2NiOElGNHhwOUpOS25fSTBuTE5mQ0ZxMzQybXFIbXVFdG5qSjFHQ1ozMkVQTEl0U2dqWGU3a2F6aTVMeTBCLWdRWFZQaEE?oc=5"
-        },
-        {
-          "name": "ВФокусе Mail",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM0pyWHFvT0JKaVpSU3NhZ1lrc0xkSjA4Z1Vmczc2Y0pTQTBLcldMNDUwTW9rODQxVFltMF9KUVhjV0NLTDVkTFFFTUd0b3lvM2NEOF9IejhHYjl4c1puRTB0YUg4Wm43R1JlUHctcEZIR3JPT2pyQnRVdHl4Q1ZEUlNfSHpBUUw3LWpNeFVOLVlOWlpWZlljaC1NSFg?oc=5"
-        },
-        {
-          "name": "Финам",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYi1BLW5hendXdGEwSUYtYm1iUC1YSE1CRV9sc1h0MENIVmhCQ1V3LWdtdnlxU1QzMTlVRUxNNW84dXB1cFVhRnFiTFZRaW1NQWtyZzBLakhBdG9IQjQ2ZFZ3MV8zR1BXYUViZGFfUjdoSmZWV0NuSXlBcmNMWWJJb0o4dmdxZk9HSmtuOUhkUDIyNDBhbkZBTUFSYTlfODQxQUNad012Zlh5T2xTdHg5X09UTXA2NzA1bWJBRDIxWkhPQjZxa2s2OWdZWTlobDJjV1VkZ1d5QlQ?oc=5"
-        },
-        {
-          "name": "RTVI",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYkZLY2FTc3NPX19ZdXNsUk5pWUw0Z2dOT3VYdkdlYW1hVy1tS0NtS0ZoT0QyVDBsUklhdmtPb2ZDcU5CcXRBZjRlQWUtaUdfYi15X2F3NEdpeTNlVlhRVU41cUxpZnNzZ2w2dEUyNERKWXdFUUxOT0pza2NHd3RUOFRXZ2hLMjRyTDhCV2NBdW5adE9xQ00wTTE0VVYzZ1BHTHNGVmNjeVkwd1EyYVc3cQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T17:56:50+00:00"
-    },
-    {
-      "title": "Фото. Встреча глав G20 на полях гольф-клуба: как открылся саммит «большой двадцатки»",
-      "summary": "В подборке публикаций: Ведомости, Президент России, DW.com. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "Ведомости",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHc4UEdpWkkxSDVWRlI5dE1IUS1fRnoxZTZMaTZKcFFENnZ3NGVuSFJvUElOMk5tNlFGaWpxYXBwS1c5UHFua1FIMTZkenhmTUdyLTNIZlhIQld3OUdFTUhiTWlUMlFpUGRLSlZSbXRmMVJKZXdzc0M0a09IQmQyRzBpTmVZbjBjdDVxblZubmZlZw?oc=5"
-        },
-        {
-          "name": "Президент России",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kcm4zYnJOaTRSM212MkxFM2JVNE83b01mUEFudXprNHRNeU9jT0JrMWdvQ0JBVDFFajlnaE1IaVpPSE1RdGlwNFllQ3dFbE41bjkwVHFnU0RxQmw2OEQ4c3pR?oc=5"
-        },
-        {
-          "name": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1lqcUNuX1hBSzc5dG1nTVhITExHQlpQX1BESEpUXzV6OGxTeFMtMlBNUXBDbF9CWWhyRWlSc0dPcFZSYms3SjJRdUszOUg2dUJaelluSC1oaTcwQjVpYU0xdGFGN3ZkMy1GMFdlbzFsS2RhVnVRQmNxQnY3TmxYT3pNTXRDdmdMb2FR?oc=5"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53RzRfbDNYRkljRFpUaUFMWDNSN2IwWG9XWC1UTlVtRmI4R053bzZ1TlM3eHBJTEY3NkhEX0pScHdwYTVsVXJ0d091VHJIWUVUTGk5QW9PUEpSZEc3TV9J0gFkQVVfeXFMTjN6RDJCWC0tMUZBVTliZUlLZldjN1RaVE5IVDNpYWFicFVRU09Ea2ZzUVZZVVlIUjRrUGxqd0FlRjl4MkFYamo0amZ5RUEtZGZqcGg4QXdkek54Vm9WSVVIaTJiLQ?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T17:59:59+00:00"
-    },
-    {
-      "title": "ЕС изменил риторику по России на переговорах с Китаем в Майами",
-      "summary": "В подборке публикаций: URA.RU, Интерфакс, Ведомости. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "URA.RU",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzWklOTnVSSXdzV2NLRUt6d09janJpNGRWbHc2eWhOeEVkSUtXN2hxeFJCaWQ1YXcxeGJCeHBndXk4QnZiM1Nj?oc=5"
-        },
-        {
-          "name": "Интерфакс",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzMkhZcURtSXlBS0d3QkRMdGFzMGRpT2RUNHE0ektGV1BockpIQW1YT3BGZ25nRmUtc2lKN1B4dnFvMEcxQzNtcnZkdU9tQdIBS0FVX3lxTE1GcWxwczNpYUJlSlc1aERNcG9WVnByc3dQOVlBMkpSRXlXdHloMkxhNVJnQ1Q1ZEJaR1NFa0hSN1hfSnU5ZkVIUzZGSQ?oc=5"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QUHVhUU1YWGVKQXBtU1p0SDdUZFY1b3BORnc5SzE5ZmxRdVNhTEpmdHByTEFoa2x6cVlRU3RBU0J4TUIzcUFYb2lCaERGRFdpeDRhS3UtUmdvY25aNUx3MmJNXzhNT1FmbkxDMExZOFgtU0ppNlo5NQ?oc=5"
-        },
-        {
-          "name": "BFM.ru",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9oMUdLVE1wYkVBWnBKckowZmw5Z1N3RERJbnZCY3RVT21hS0ZUb3B3SG5Tc3JQdFlqN2ZwdGZNeWwwSWFT0gFKQVVfeXFMTUxpSkYyNXhndGFsdGRaTDFvVFlBZlZMS0U1NmF4bzNjb203X2xTMGpOWE94cC1sRkV6b0RHcm9RQUJMVS1VNWNudUE?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T09:12:00+00:00"
-    },
-    {
-      "title": "Спасатели борются за жизни людей после землетрясения в Китае: видео",
-      "summary": "В подборке публикаций: Погода Mail, Meduza, BBC. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "Погода Mail",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZblVGUXJGVmo4MHVlNEU5UGxhc3NwbWl2d0RMTmhCSktMdC1jNGEySUVHbEp5Y0Z6SV9VSF9UMVp3S1FoVjBpcE1tWlZIdw?oc=5"
-        },
-        {
-          "name": "Meduza",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcl9MckxnaEZTRDBab3lTUXRyMnoyS3F6Yk5tN0ZiSTJIcVNqRnh6MXdLOThWVmxXTjVuMW5qR0tRa2QyX2Zlb2FaMXZtQzRIQ0NrZ3hKLTdyWG01WjFhYTBVMGlrNUFJaG5ZTXdWX2RzczY3TVd6b1A1RTZUVzVvU1BNa19wX1JUOUZxSHdhZzZNTkw4VHhFdEpXbWdfcWRCVHBQck85NVRuVnlVOTFNMm1ianVOdll2dndQbHNxLXU3T2dKd2tjNDBEUzNTeTZib0HSAdcBQVVfeXFMTXh0UDJBUV85WmdSNGZXbEJlSnZ6ODJuLTFncjZOck5XNTA1cFJlMWY0OXN3SEZ3V1AwLUNmRDl4emR4Q3FJSjVESXQ5Z1A5OC1qdmUxUk5UbzJSX2Y0Z0lmTjdSTmxYaWZYZlQ2akp4bVJjLWJkM202ZUY5ejBBeXZhV01YdDBKaHJmS1lkeV9QSlJ1VVJ2ZW14cTNFRFRqc05kbFFZQXFra0NBTVh2RjR1cGItS05ha3dRLUxUNWk3MzJwUEJDTERiek5MUkNnTlM0VmRuMGs?oc=5"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04c2ZDSlgxdXc3b05LUUF2OVVzWnF6ejA2NkRxQzFjOE5vVmQ5MnluS21LWExsMEp5MjZpRmU4dmNSVDJ3Tmk4NXh0djFCUEhkM2hKdXF4RTRtb1hyczZ30gFkQVVfeXFMTkpLQkxlakdta0VubjU0WEF5djJiQVIxdFo2Z082RzB5SHJIdUFKSnllZmZKbHllSkVfTWJ6aGs4Z1BOVGMxN1d1eEtPMnBKWGRBc25tMHhZZ2FTeHNKcjZMQ3BQQQ?oc=5"
-        },
-        {
-          "name": "Forbes.ru",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQemZCX0hVaWZPSFpwWWhZRzItT2NrVFpMRm1SODBxWjlqNlpfUGIyQ3RZaF9SbmFIa2p1ckhZQUhPMk9NZGlsaVpCZ3B0Mnc2UER3VXIwRHZza3hGWnBLd3dSRDMtY1hMMi1tMDFWbkFJVXd0S1VKWWQ1cUZMbm5vUVBJY0wwV040R0cwcHBLWV9FNVczbUhHTTZ6dzBWWUFBOWxyWkQ4WXRLRDItemF1Qg?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T08:55:07+00:00"
-    }
-  ],
-  "russia": [
-    {
-      "title": "Россия объявила перемирие на фронте в Новый год и Рождество",
-      "summary": "В подборке публикаций: tass_agency · Telegram, kommersant · Telegram, URA.RU. Подробности и разные версии событий — по ссылкам ниже.",
+      "title": "Израильский снаряд по ошибке попал в пост ООН, погибли миротворцы",
+      "summary": "В подборке публикаций: tass_agency · Telegram, tass_agency · Telegram, kommersant · Telegram. Подробности и разные версии событий — по ссылкам ниже.",
       "category": "В фокусе",
       "sources": [
         {
           "name": "tass_agency · Telegram",
-          "url": "https://t.me/tass_agency/410864"
+          "url": "https://t.me/tass_agency/411236"
+        },
+        {
+          "name": "tass_agency · Telegram",
+          "url": "https://t.me/tass_agency/411234"
         },
         {
           "name": "kommersant · Telegram",
-          "url": "https://t.me/kommersant/121757"
+          "url": "https://t.me/kommersant/121908"
         },
         {
           "name": "URA.RU",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiMi1aVUdJLUtuQTRuZk9ZNmcyRFlyb0xBXzl4MVl6VjF4NUd0akJZUUE1c0RGVVJDWU9qeVpfYXluRkdVenhF?oc=5"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lbUl0UTlYRmRiRFdBYzBOS3hnTk9uc2hmUmdWUENwdk1uVzQ3QVhxRDA2ODdyNFZGekM0LVcwMnFYb05XQVhvTzFQbmhtY0RtQ3duLWUzYzJRTWlJYktB0gFkQVVfeXFMT1JNN1g2MjYweDR6VVAzY0VYMmYtZUxYdjFoczIxLV85dE1ZekdjWnY0UEJCQXhmdjBmN2VTRUU5dy13Nmh4QVdHOFR3TlVnMjdtbEdCaEVEQlY3VjRZVlk5Wlh3bA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBenV3eFoyY0RfSFp5cHhYTlpxZ1ZDQ290TkMtd0hCcnF5OEI4QnY2X0JCSHhEUzZQaUNGdXBiQk54S1FMZ184?oc=5"
         }
       ],
-      "publishedAt": "2026-12-14T13:25:00+00:00"
+      "publishedAt": "2026-12-16T14:53:00+00:00"
     },
     {
-      "title": "ФАС запретит рекламу в Telegram и YouTube с 1 января 2027 года",
-      "summary": "В подборке публикаций: kommersant · Telegram, kommersant · Telegram, rbc_news · Telegram. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "kommersant · Telegram",
-          "url": "https://t.me/kommersant/121757"
-        },
-        {
-          "name": "kommersant · Telegram",
-          "url": "https://t.me/kommersant/121753"
-        },
-        {
-          "name": "rbc_news · Telegram",
-          "url": "https://t.me/rbc_news/162746"
-        },
-        {
-          "name": "Ведомости",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kSEsycUd2WGlJNXZkcmJaVWJ1RVNjMkhLQ0prS3NjS2ZOenpVX0FFdXlqLWVUS0ROTVFYNFRuemFqcWtXc2JhVldyVVRyMXNWNk1LUkI0a0pPYXNBRHVlX3cxcGszbElvRGw1bmlVU1NoRTB2MXI1bkFndWk?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T07:14:08+00:00"
-    },
-    {
-      "title": "О чем говорил Дональд Трамп на G20. Главное из заявлений президента США",
-      "summary": "В подборке публикаций: rbc_news · Telegram, ВФокусе Mail. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "rbc_news · Telegram",
-          "url": "https://t.me/rbc_news/162730"
-        },
-        {
-          "name": "ВФокусе Mail",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVlFLVJ6MjA4SWpQbnhfR3BtVm4wNVgxeUM1anJqd0lnQmJDRENjMnpOVHVjajJKSFJjWU5xaDlNbDJCa0YxLUtsc3owT0V5TktLdG1KU0JSNndpY3cyaUdGLUV0ekxXcW9obHJ1eTBKZzNEUzhrUk1oeEoyWXl1RzRvSjlqeUpxbThxTVFoV0JxYnY1RE1Yc1RGWmsxU1FCWURFTVhmTGl5YmhRdklYNw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T19:23:11+00:00"
-    },
-    {
-      "title": "Мишустин назначил нового замглавы Минфина РФ",
-      "summary": "В подборке публикаций: rbc_news · Telegram, URA.RU. Подробности и разные версии событий — по ссылкам ниже.",
-      "category": "В фокусе",
-      "sources": [
-        {
-          "name": "rbc_news · Telegram",
-          "url": "https://t.me/rbc_news/162740"
-        },
-        {
-          "name": "URA.RU",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02ZVNGOGJjWl9HUEdZVkFrMzNiZWZiMzloRFRZTE01T09PX2x0SkdxME1RN0hlMHV6U3V0dEgzaElVY3FCRmUw?oc=5"
-        }
-      ],
-      "publishedAt": "2026-12-14T17:32:00+00:00"
-    },
-    {
-      "title": "Об Украине и сигнале G20: главные заявления Путина на саммите в Майами",
-      "summary": "В подборке публикаций: Ведомости, Meduza, Интерфакс. Подробности и разные версии событий — по ссылкам ниже.",
+      "title": "Бразилия не признала совместную декларацию по итогам саммита G20",
+      "summary": "В подборке публикаций: Ведомости, Министерство иностранных дел Российской Федерации, Радио Свобода. Подробности и разные версии событий — по ссылкам ниже.",
       "category": "В фокусе",
       "sources": [
         {
           "name": "Ведомости",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZVYzZnNuRlJGMHVLSkhiU2M2Nlh3eTVtS282NTdsLVA3alRqUnVPYWljWFZyNnl0aldMb3NwQUZadjdSTk1scUhLQS1RZVBMUTFPV2owam1IZDF4NnJUbkhZcHowTlRCSFkwUnFOcHE5SmpLZXUycHhRNUw4cUZOVXhKZDZHVW5EZlR1Q2t3SDBDZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHpjYl91N2lnNmFpS18tdmpacHNiajhxTUlGWk5wNTgzZTBtTUJreDUweXh5ZlpyTDB5VUVJdTlZMFlXNWZaV2RWa1RHV1RfaUh6c01pREM3Nk01R2RuUXY4cGFIZ3p2QkxOZUZDVzVNR2J0am0tb2JQRi1YWGV1LXhib19aQQ?oc=5"
         },
         {
-          "name": "Meduza",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQMWVJYWs3YXFiUmVoSlpONDF3VFdQc29FSDgzSTVTT0tKeS12ZkhNQ1A5RVgwNXNvZFNZUTN0eVFERW80VDVHQXFBb0l0VWVmc3hKZTlfczdmb3p0SnNZQTg3NlhFR050d2F1V2I0WFZYRF82eXRkM2JkbDZFUWZHcjB0T3ZfRWJJS1JOTEU2Wk5iNTlXbXVzN1g4U0RERThLLVJxYVhnQmxkV0YyemgyTlppaWV0V2xORGdaa0RnMm9KSVJzeGlncGoxVnZyRVVxaS1pVnJiLWMyM2x3TUZkcVpyRmhlZmhWSVlXclBsTFRRT2M4WDk5bUswSGdPOWItanZRRm9lVjNGUnREeUQ5OHBLYnk5MHVYQU5QTdIBogJBVV95cUxORWF0aHU2cER5T0N5eU8wemxaMkI2MWJiWVZyZ0hLWjE3aWpETmg2b2VkSDNGN0tLVUszX1ZjMEk0aVJXWHBkdW91VElPYUJ6WEExUWZ2Xy1sZUx6eHJKRkROV3FwcHRFUnh6R1R1NkFqVXdzVmNoZm10Y3EzanMtWmxHa1FCV093dmFKMG9UMnNiTEpUWGlnZ3F3Nk1xYy0wTFlfVEZTNjhhc2I3Z3FoMDV5S2EyTHdNaGU3V1llSzJWMXJGQUJ2cGxOOE9qX25kdnhCcXRKWmtNVTN2ZnVnWTNwTzhsYmtRblFRRHlMNGpiUEM0VGRpMnB6SW9RekQxWVQ5OVpoSkxwUWJNS3dTM2M3NGd1LXFJYWhKUEROcGRtUQ?oc=5"
+          "name": "Министерство иностранных дел Российской Федерации",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BcDdUMVBTUmhqejFqQzZ4S1F1MUp0YmFLZElzMnNyR1AtUUVJMU9RMmtkRDBfbHhwUHhGcUlabDlxdzdfV2w1Q2p6LXBCYVd3bHM2ZU9qMHR3dw?oc=5"
+        },
+        {
+          "name": "Радио Свобода",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkhsSnNJbUpHeHVwVmJzQnZRSWRCS0xTczdZdGxtUkwtRi1jUEtodXBIYTZ1X1NmZEI4d0t1cVNKaC1Gd1R1Z2hjZlBDeVpfR0ZvaHVuSjhwbTlhZ3B3b1YzeGpDZ3VvWC1OaHB6bjBEZ3dBaWFqU3lkMTF2WkdwWC01ejM3TXVRUlYwU05yOHpQY1BYY05VTnVVWTR5TlQ0empaN0hoellUUzDSAa4BQVVfeXFMT0drSk5QWk1LUFlyQnBOUjR6VWhNczhoaUlkRGNPbDEzNWt4NU1nNWZtM1p0bkVDQ252a3gzM1VmeUxxZUxCOEQ4UXJvZTJFMmZ3Z3c0ZUFKMHJocXd2eXdNNHkxTHhGTDVfaVJxSzYzWkIwTHhfOUtlSk5WaHJDM2x0NVNKWExDb3VyM05xRXFqdE9zWFh4OVR4UUNmbVVmeFZvYWR0UlVjWGdST3B3?oc=5"
+        },
+        {
+          "name": "The Bell",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2Fub2xtVjhRcVNCc2xPR3lMdmJoUGRPVHNIQXJuTjFyMFl5dThuUlI2NEZyX19lbnl2V09jRHpNRjlsXzBGT29BSFQ1LTA1RGFMOU5yeUpDalZsR0llNi1rQjVxLVVpczNYbi0yTTZFNGhXaTZmRkstY2lkSTZ2ZjIyVkcyMTdZUld6WC0tU0RFY0NqaS1nOTc0OW9aV09wNTl1WEtRMWNYZWM2aTVDZV8wMThRUEkyU0RrcQ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-16T03:29:37+00:00"
+    },
+    {
+      "title": "Си Цзиньпин назвал четыре приоритета для стран G20",
+      "summary": "В подборке публикаций: Lenta News, Финам, Финансы Mail. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "Lenta News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUNTNTJSVkwyekJGN3ZiVlZ6QklqaGdiWFh6RlgyaE1kQW10QWZwbE0tOXRHWlJKZVpfODJ5ZFZPaG9jWERTVGZzbDNnZTBKR05aazI4MWlpRXIxWUlBcXBNa0paNklpVWVkN2c3bl9OZV9MbHU4S2RUNzdiX3dqX0dySE1WTlNGRllFVHI0cmNnQdIBlwFBVV95cUxNUGFIVk0ySlVpM21jY3hDZi1ZNHE5SHlMZmE4MmJ5NG04MllFYTdiMTB2cmZjSkZ1WE9wU3dMLS1EZ29UWHZ6ZllWazBqYlp2akNHc1VJU0RLWTFZU2RpNS1GVXdxZ2ZFMVBRYkJIRUp3MXhZdnhMZUNfZ05rNFMwUU1DMWhWMGJxMGQtNW0xQ0xTVU9tc1VR?oc=5"
+        },
+        {
+          "name": "Финам",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3FtOFJmZ1ZQSkcyY3VhWnd1eG93WF9rQ2VwYy1zOWFib3NDWGluTGFrd0ZNQWNfU3JYTXZmbkFncm9TMy1ock5BMlB6ak1EMEVxY0JYTmVySmFIRVZkYnhaTHBiVUs1YUZma2JGOEJvOUdOYnhRMjhNdzdwVy1MQXVYaU90TjFTaF9RY2pfTXRSXzgzbm5ybjZZVVBERUpyY0xmZUxXNVBtSTFR?oc=5"
+        },
+        {
+          "name": "Финансы Mail",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGEyaEZmNzdRaGt1ZVI0aktLMHhxdGtTeGNlQkxVRXB4cGdIRldIaFQ5M0VBWktoSjNUWjhUb19SMWoyckk5aE5zYlM0QXBOd09CN015WlBVeDdLQ0Ytd1c0QUZUc2ZaVnhMUEJzcGNJeHc0bi1UQlVUV2ZiRk1Bal9LNmdWZ1plc29YeHIxVFJpcmNNWExYNEh0b2d3TjFLR0U2NFNn?oc=5"
         },
         {
           "name": "Интерфакс",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wb2Z0U3g0elhDMVQ4a3haLTZDVFFfOGdqMTRoS3M5N3FNSXpVLTdDa3RNZnZROW9lcU9ENHE4OFh2RXpMUElmdEdJT3lpd9IBS0FVX3lxTFAwbUUxeXRZZDdZeUN3OHpoMTF4c2RiNjFsTW9kY1l4aFlRM095QXpZVDUxS1FBYm92VzVfU2h4YmM1MHd2VDhlWkZqQQ?oc=5"
-        },
-        {
-          "name": "Президент России",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zMHBfLUNMa3duRTUyVnA1bmVtQWdHMmZyVnZIZzZtczZnb3lVZ0lyTTZnaHloRzBXczdKTHp1bXBMbjBIYmRuVHBiMjJvQmxUcTdicUd5NWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40NDVDZExsQXlBSGpQb0t2eDIwUXFIMmF3NGV6R1U0cG05ZUVaSFlNSENEa0VjTEtxX1E5TGo3TGZsNDRQZTFDajV6ZmdHd9IBS0FVX3lxTE80STVWTWJrb21Sdm9iZG9EZW5xdkw4S0lyc0NoUzNkN2h2ME1VMXZxNnJJdHpqLVRrT2lEVzg3VTNHam1pcWxET3h3WQ?oc=5"
         }
       ],
-      "publishedAt": "2026-12-14T17:45:17+00:00"
+      "publishedAt": "2026-12-16T04:44:40+00:00"
+    },
+    {
+      "title": "Цена Brent опустилась ниже $83 за баррель впервые с августа",
+      "summary": "В подборке публикаций: БИЗНЕС Online — Новости Казани, Интерфакс, Investing.com. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "БИЗНЕС Online — Новости Казани",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxTDN1N3hfeXFLejd2alBvQVNfU3B1UEhuaUF6NE5sRkNLM3ZRYkI2cUNQOGo4Z1JJbGk3aFllakJxbjVQXzFWTk85TGZpM1B2cjQxd9IBU0FVX3lxTE5DOHF0WHNmQm1WaE9WdVFKeVVTUkFKZW90T2VwMG1yVThFSEExX05jenItUHdFTDVKSngzWjl2V2pKQkk2eXp3dzhtbWFHOEtyTmd3?oc=5"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WWDUyMEs3WHlkd1hDTVhBRlhmcklzdnMxUXB2WTRkQWlIUEY2Tkd0cEI2WmFFcWppakprZjRXZWVnZU5GZ0lKdnZES3RrTUtQVlHSAUtBVV95cUxQd2c3TWRWSWxRckVBaG5IR19kX1FnUmNZdTREN1F0bDZSckRoWnJ0NjE2QXZmam9xMlNvOXdtY2IwNDBTa19TblBsT2M?oc=5"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rTm5rODRYd0xsM1U3dTJLc0p1MDluXzBYNEhmX01FdXFES0hldHdTZ0J6Unphcl9Xem00T1FiRHhSS1gxSlBVdjVMNm9mM1l0NlpPWENnS0RvQ19LYnRGOWIxUnNueDQtay1Kd0RNMA?oc=5"
+        },
+        {
+          "name": "Финам",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPajlSZzFxQ3hwczI4SUtmWlAtc1B5UTJxUVhLZHBrQ3BLMU9IME4tb3BsWUN3Vl9XV0w4YTZQaHFwZWJmTUlra29MWXl2Tk9rb2gxZWNYYjNMc3loNjZ0RFB3dTlVd3YxMnhLX2IwWmdETzMxdXBQVEpVeGktOW5Pc3l6RFBnVDFZTlRZVWVEODdwSlI0OWU5Nk5udUcyN0tHZWdqeDdWb3RYdw?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-15T20:29:00+00:00"
+    },
+    {
+      "title": "Токаев предложил G20 сотрудничество по критически важным ископаемым Казахстана: добыча, переработка",
+      "summary": "В подборке публикаций: Финансы Mail, Интерфакс, Вестник Кавказа. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "Финансы Mail",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdVpaWjd6aEp4a0dXV1RnOXAyR20wdHVWU3BIdERGd1l6WXV3QkFxRWxubXM5aEpmTHBDbVU4R0IwUXdCc2hxVmZtLVdpTWRGbDFaMVh0MlVPMFQxUTA2dkgxOWlMeXZfeVBON0tlM2NJREVzdnBYVmxVdVdmbW1ubnVUVzU5MW9wdWNoUU9PMkU1dlhyakJ3WDR0eVFKRUh4dWswVVpkbjlENHI2Y2tydjhUVXUwWjZyREV4TWtEZnZZLUk?oc=5"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WX0NzV2hrSHZVcHVUZF9VMTRyUUN0bnlYbW42UklsSVE0VXZzY3IxSU1nQnNmVFV1SU9qcTJOSll6aEJ1cGZsY2VTZEotd9IBS0FVX3lxTE5NcTJhVy1oUlR6bEtGNlFBR3R2MTdNQ3ItTFJCcjNOeEtuWWZlRUJEYXZ1R3dyeDN6R1dYbHVIYlFpNkZudWwwZlltaw?oc=5"
+        },
+        {
+          "name": "Вестник Кавказа",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ2p6OHNDRk04OHBHcjRhN3ZPZ3lVakhaVHF6TTg4MEVJNjRNY1dNRnRHYXhkUU90eXZ1RzV2MUk4dmtkV3dCV1hqWTR6clZkdXlBMXEyeUhJWU1TMl95eW9YVnlJNEVrMEUyQnotVy1iRmkydURfWmFxa1VqLXJFd3RYSzjSAUpBVV95cUxQUk01UkVHNFhVZ0V0U2MyRUl2UXFCVkp2b1I2STZzQjY3X3V1S2tIeEYwTlRxUHBmbDQ3NTdjMWdFNmhOM0N1aDdRQQ?oc=5"
+        },
+        {
+          "name": "Ритм Евразии",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU2hDQ0pKR29vQXZUbkYyOXdGd1RIRjZPMFA3ZkUtOWtHd0NZM2lDaGowN3pNZERwNHZ2Y2txZE9jSlFST1VaRWNldVZyWlVVYkY5dld4ZURYVnBfaVBYd0plcURrT3BVUWFrVzFuM2lpZnNyUEFyWDg1U0tZWmdJVHJrVVg1RW5FckRTbU0xSnFVUFc2UjNqZ29yUkxUOXgzNkxhVHdicmdNWjJsMGJWY0xUZzNpVTFwTFU2T2hn?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-16T08:12:47+00:00"
+    }
+  ],
+  "russia": [
+    {
+      "title": "Путин поручил Минобороны улучшить подготовку подразделений для борьбы с дронами",
+      "summary": "В подборке публикаций: rbc_news · Telegram, URA.RU, Интерфакс. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "rbc_news · Telegram",
+          "url": "https://t.me/rbc_news/162878"
+        },
+        {
+          "name": "URA.RU",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zaVlpdGdHTDNLejF5Rk1MampqdGJLWGM1aEs4NFFjT2thNVVLUU5NNzhoazZ4Y3JHbGZLLWZoZU1oX1BQanZn?oc=5"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HZEwtdF9OMmtVRmNzb0ViMmVMMXpGaHAtVl9KVS12OVNLNXVpemtRUHpnekZfSW9rODh2bkxmLVpTY3J0NTNFdDk0cnY1WWPSAUtBVV95cUxPb29pbWw3djZMcC05aWxOeUw3Mjk3dmx0dDFKRXNIbkpxdlVSTVRuVG9NMEYxdTZZQVVkYzRaRWJ6NFl5TTZoSGhqSnc?oc=5"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmNVFpeERGSXFTWDlYYWxuOVp0NzZPVVEyZDA1c21USGIwQktxX2pubUxHbWtDOWVuZHZjOEdwX2VjdUxzaHM1OUZJaEpuQlNLVjF2R0xXdHVvRXlubkxoMExoV3V2M2lIeWhreVB4djhMZWJIdzdnVlpBLWM?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-16T13:44:00+00:00"
+    },
+    {
+      "title": "Российские заводы производителя красок Dulux вывели из внешнего управления",
+      "summary": "В подборке публикаций: kommersant · Telegram, EADaily, newizv.ru. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "kommersant · Telegram",
+          "url": "https://t.me/kommersant/121914"
+        },
+        {
+          "name": "EADaily",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUVtOE9ySlFBQnBBT25kX0pYUXoxMGxKcWotZDNMREFmd21NS214ZWdZSEU4ZlJScy1pekw3MDN6TkthQjQtVlZKdHFVTTJ4TlgtQUtJNHFuTzlHdEtHSnN1OHZ5WXFtX2RXLTNtQlk3bGY5RkN0QVNmaERGNW03UlRQbnFteFY0ZllLal9XY0tWZHBCTEpSN2JwT1ZXbzFab0xtWmdXTmIzWEZKYXBnX2tiN2owYjDSAbsBQVVfeXFMTmk4LXQ5UUZEamZDemRnRWxmOXZ4VDNYR1Y1RW9WenF4dTJoU2UyTTFqbTFBd0xsZUV5X1h0dlVfRjFMbm40N0VoZENXQzhoY2NVencyQlpnRjdwajJjcVpicjdpVC14QWJwQkhLWk80WGRhY0R5QXVhMFg5aU92TjN5SnctUTZFaDVCS05XQ3M3dFFOT3JqYzdpWTNsQ1NsSnBmaENQT1hIVWlPLTRYdGFzRldLaWhIM3ozUQ?oc=5"
+        },
+        {
+          "name": "newizv.ru",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWTlyWmhhVFRUaEhGbzNqQjdNeWU2NWJLN1l5NGUxX1VKSkNhOUNpaElKa0tMM2MySkZpemNJaGdEUjdrcXJxd3M5TDhGenNnbkdLSmc4VjZ4OXJkRncwa1k3OUlPWjZFejBGVndXeURQNDNwVHdDN1JldWNLUF9YR2tMUEpXdndZNWgwMUNka1g1N3RIVnhXYVN1U3FRT2R1MS1zNWpoM2MtdXpVS0pYcnlR?oc=5"
+        },
+        {
+          "name": "Эксперт",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1hSWEVpYmJ4WFo5Rkx4TmxkRzJGSm16RHplVUlESzUyb3BFV0JUcUgzUmNxYklULVl5ZERSaENrMWJObjNXZHRWdkFDZ1lHanBfMkIzRzRGVUJyVjc3aGY2NzBRaEdrVTRjSm1UTmxDSlFVRjIxaDJjcDFYOXo2Y2J1OUhTbXU0LWNFT09VbWlTSkttd0U2dlp0Nm5RZEU?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-16T13:05:00+00:00"
+    },
+    {
+      "title": "Итоги масштабного обмена военнопленными между Россией и Украиной",
+      "summary": "В подборке публикаций: tass_agency · Telegram, rbc_news · Telegram, Ведомости. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "tass_agency · Telegram",
+          "url": "https://t.me/tass_agency/411238"
+        },
+        {
+          "name": "rbc_news · Telegram",
+          "url": "https://t.me/rbc_news/162870"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTZnQ2J5ajJ3aGFTcThBelY1dmRkSEtlUndPLVNBTFd4LVpja2JUbTdxQ01yMUF4RXp5R3BaNDNYbmdjdVl0ejVKWmQ3WVdlOE9KUXZCd2tyaVdMVTNBV0RaLWx1em9hTjRLV1VHbDBveW9MRmdjSGdub1J4dXhpUV8tNHRLbS1hbkNLQUNGMzU?oc=5"
+        },
+        {
+          "name": "URA.RU",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9MamlGTDZiRTlxSW1pcGtSSnE2VzRlRlJHaDlYY1Z0cGloT3dNMUM4RTF5SHNYTDV0ZFJhb0xtQjR0c3YwLWdB?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-16T13:28:59+00:00"
+    },
+    {
+      "title": "В РПЦ высказались против возвращения памятника Дзержинскому на Лубянку",
+      "summary": "В подборке публикаций: Интерфакс, Радио Свобода, Ведомости. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "Интерфакс",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10WEhNX2xrZFQ0UEYwTlJuNzZYVlJtaDZHdE1fWWZISUs5clkzbnBmZUpfcWtER0gxbnAzVEZjRkVpMlR0bEZfNVExdm5vNWvSAUtBVV95cUxQQVNGcG04dlNPUlVHNVpkWkMzMDkydk1MTzRfMVFKR0RUdmdTVUdYd2lMbHV6aVZQLTdwMW9JMktIUGNmMzdaTzh2bU0?oc=5"
+        },
+        {
+          "name": "Радио Свобода",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhQ3VEcUVzSGp4TDdQbklzdE9JTlZLUzVnVnlDcFFKZHZYbEt1QlM5S0dRU2tESmtGQ056aXRUT0JPVFpGN3g4WmZ6TDRyd1ZDdllLMG81SE5SREhKempnNHlRblBCUDTSAWpBVV95cUxOOEFkOE56QVBJc2dXcE1rb2RWVjB1VF9FNGtGVHJWd3R6OVcwelB4NlhJSTVNdmo5TlpNZ2NOSVRSQjRlZmc4V1RuX2VQX29VaG1Fam5jb2FiUWlONGV0V3FaS0hwaktqdU13?oc=5"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQkJXNWFUb3pyeW1zbUgtUmtPaGlkb2pFWlFXaml1N3pzR1MyMjJNY1lCVVVTTm52U0lZR2RPeGQwZFdXNnV3VlBmQVE2RWhuUlpjdWYxYzFYT2NQRWpnMzZsalMybVpENTVoS1RoNC1aNEF5Q2hhUjB5XzNScEl3bW85cXJTSGVuQk5oVDN2ZjZybloyTnlF?oc=5"
+        },
+        {
+          "name": "Meduza",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc200WUhGY1d0ZVJDbl9neldBZGNwZm01MzZtZjVzckpPaFZ4c1FqcU0weEVhX2p6bXV2bU1xbkR1VFhyX2xvTm1DNVpMQndScTRmR1B4RENGTDRESnNYR011Z3BLUnNsNVRmUjcwSjN2aFJWQ3RiczdicllzQzllZ3B1ZkdnMk9od0J4TFY0UzY5ZlZRemVpLWZhVTEtY01kOHFVZUptY0Y4N1VtS0R5WDhQZUdsdXVDZmVmb013Zm1IM3pWUjVxQkV4LUltODRkMlJacmpXakQ1Z9IB3wFBVV95cUxQeEhTRE4xOVRjRzBLRjZ1N29Mb1k1UC16TEh2SV85enRBMTRLdnBPWjJfRnZBV0J2LXd1STV2OGgydERFY2xuQmFRUGR3TnNLZGJ1LWJTSnRWRnhHS2VPWGR6eXFyZEkyUGpoTjJGRncySkZYVGcybDU1WlBjWkJVbWIxbF9RcTdMVWtWMkYzT1FTS2djdDhvWWx2S3gyWEVOYkFwZWJUSlBYdjhxbVZGVXExc2wwNmRMeENtNERLRGRqU3FiQWFWRHhZQVl2UW53Q0tUdTJlSWpHNzJJcldV?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-16T10:27:00+00:00"
+    },
+    {
+      "title": "«Главная цель ночи — \"Южмаш\"». ВС России нанесли массированный удар по Украине, горят завод и цех сборки БПЛА",
+      "summary": "В подборке публикаций: Lenta News, Интерфакс, Ведомости. Подробности и разные версии событий — по ссылкам ниже.",
+      "category": "В фокусе",
+      "sources": [
+        {
+          "name": "Lenta News",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RQ3pOVE11TVNqVGFDYVVfcWVxV0JtSEZNbVlWaTVNODBybVlRWWdkRmxuTG9hZkJCZW5naVhNeHpEeG1BUkJEZm9UcmlpSEVabkppb1hsVFdsTlNqOEx4TGE1Q3QxWEtYNnVsV9IBckFVX3lxTE1mR0JhVGFmY0Q1bGI2T0steENLUWdoZ2RTYWlWeTJqWG5vZWFIM2pLbzR3Y2ZyYXFMSWhFT0lDSHNEUmZSR0JmQVNaLWdlR0xoMmtmcC14YTgwcFZrTkE1b05wTmpZYXVhMUtvNTRSMUJGQQ?oc=5"
+        },
+        {
+          "name": "Интерфакс",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oenhBQXJ3dXJoVE8tM1NBcWF5ZHp3bUN5dWh5OWprZ1FfakpVeGhpTGs0R0plTFg1alFNYU9oVE56OTJIblFlc3RiX2x1UdIBS0FVX3lxTFAwbk1HMXdZd1lSUmhhV3Z3aVdyRGV1QVNvdjQ4dDJSdFZuOWl0cmZPRFBPYUhrUFFGYUVERjB5amlheVktOTA1a0stUQ?oc=5"
+        },
+        {
+          "name": "Ведомости",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkMzbm5nYWwtRFAtbHJWZHNYN19UWXdMaXdnRUw0a1o2d3gxcGJZX3RtYTk2enpvNjhHblhzUEdHVFhUQWlwOUlWdmZoZS1UdU5MLTZ3bUNZN2pSVjRmSjBaUzF0YnVnUkJRaDlCUkpVTHNoWFdZQXFfaEZ6dkhrZ0JFZzZWWF9MWkRr?oc=5"
+        },
+        {
+          "name": "URA.RU",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5NTEgzajFhMV94RTRqRzQ0VUZlS1hxRUJfM2ljSHBPSlFFR2FtdUlYWjkyQzkyV2Fyc0xlY0N0c0QzWlpDbzBJ?oc=5"
+        }
+      ],
+      "publishedAt": "2026-12-16T09:08:00+00:00"
     }
   ],
   "telegram": [
     {
-      "name": "kommersant · Telegram",
-      "url": "https://t.me/kommersant/121762",
-      "publishedAt": "2026-12-14T22:39:09+00:00",
-      "title": "Суд отклонил третью попытку Минюста США предъявить обвинение бывшему директору ФБР Джеймсу Коми , сообщает CBS News. Адвокаты…"
-    },
-    {
       "name": "tass_agency · Telegram",
-      "url": "https://t.me/tass_agency/410874",
-      "publishedAt": "2026-12-14T22:34:16+00:00",
-      "title": "Международная морская организация ООН осуждает атаку Украины на порт Бенгази в Ливии. Об этом заявил ее генсек Арсенио…"
-    },
-    {
-      "name": "tass_agency · Telegram",
-      "url": "https://t.me/tass_agency/410873",
-      "publishedAt": "2026-12-14T22:27:01+00:00",
-      "title": "📷 \"Взяла дама в оборот неплохую компанию\": Мария Захарова опубликовала фото Лаврова с Рубио, Фиданом и коллегами из…"
-    },
-    {
-      "name": "kommersant · Telegram",
-      "url": "https://t.me/kommersant/121760",
-      "publishedAt": "2026-12-14T21:05:30+00:00",
-      "title": "Комиссия Госсовета по транспорту, по данным «Ъ», одобрила идею о расширении системы «Платон» . Речь идет о взимании…"
+      "url": "https://t.me/tass_agency/411244",
+      "publishedAt": "2026-12-16T15:48:01+00:00",
+      "title": "Майя Санду предоставила гражданство Молдавии режиссеру Андрею Звягинцеву*, его жене Анне и сыну Петру. * Признан в РФ…"
     },
     {
       "name": "rbc_news · Telegram",
-      "url": "https://t.me/rbc_news/162748",
-      "publishedAt": "2026-12-14T20:52:03+00:00",
-      "title": "Президент Финляндии Александр Стубб на саммите лидеров G20 в Майами предупредил о вероятности «катастрофы», связанной с искусственным интеллектом,…"
+      "url": "https://t.me/rbc_news/162883",
+      "publishedAt": "2026-12-16T15:45:50+00:00",
+      "title": "💲 ЦБ оставил официальный курс доллара ниже ₽84 Официальный курс валют на четверг, 17 декабря: 🔺 доллар —…"
+    },
+    {
+      "name": "kommersant · Telegram",
+      "url": "https://t.me/kommersant/121915",
+      "publishedAt": "2026-12-16T15:45:50+00:00",
+      "title": "Испанская компания Inditex (бренды Zara, Pull&Bear, Massimo Dutti, Bershka) впервые с 2017 года обошла по капитализации французскую группу…"
+    },
+    {
+      "name": "tass_agency · Telegram",
+      "url": "https://t.me/tass_agency/411243",
+      "publishedAt": "2026-12-16T15:39:38+00:00",
+      "title": "❗️ Журналист Первого канала Акинченко освобожден из-под стражи в США, он подлежит депортации, сообщили ТАСС в пресс-службе МВБ.…"
+    },
+    {
+      "name": "kommersant · Telegram",
+      "url": "https://t.me/kommersant/121914",
+      "publishedAt": "2026-12-16T15:31:20+00:00",
+      "title": "Владимир Путин вывел из-под временного управления российские активы нидерландского производителя красок AkzoNobel (бренды Dulux и Pinotex), следует из…"
     },
     {
       "name": "rbc_news · Telegram",
-      "url": "https://t.me/rbc_news/162746",
-      "publishedAt": "2026-12-14T20:07:45+00:00",
-      "title": "Главные новости к вечеру 14 декабря. Кратко: ▪️ Владимир Путин выступил по видеосвязи на G20. ▪️ В Думе…"
+      "url": "https://t.me/rbc_news/162882",
+      "publishedAt": "2026-12-16T15:19:23+00:00",
+      "title": "Освобожденный в США корреспондент «Первого канала» Михаил Акинченко вылетел в Россию совместно с российской делегацией саммита G20, сообщили…"
     }
   ],
   "telegramStatus": {
-    "checked": 46,
+    "checked": 59,
     "unavailable": []
   }
 }
