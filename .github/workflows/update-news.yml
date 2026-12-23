@@ -8,6 +8,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 concurrency:
   group: news-publication
   cancel-in-progress: false
@@ -40,6 +41,19 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # upload-artifact v4 becomes visible to the API with a short lag; deploy-pages
+      # otherwise starts in the same second and fails with "No artifacts named github-pages".
+      - name: Wait for pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 30); do
+            if gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" \
+                 --jq '.artifacts[].name' | grep -qx 'github-pages'; then exit 0; fi
+            sleep 2
+          done
+          echo "::error::github-pages artifact not visible after 60s"
+          exit 1
       - name: Deploy fresh issue
         id: deployment
         uses: actions/deploy-pages@v5
