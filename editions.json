@@ -1175,34 +1175,10 @@
     {
       "date": "2026-12-24",
       "releaseAt": "2026-12-24T20:00:00+03:00",
-      "updatedAt": "2026-12-23T18:48:06.882137+00:00",
+      "updatedAt": "2026-12-23T18:53:08.447489+00:00",
       "prepared": true,
       "note": "Автоматическая подборка русскоязычных СМИ. Telegram отмечен прямыми ссылками; свежие посты каналов доступны ниже. Рейтинг отражает освещение темы, а не число репостов.",
       "world": [
-        {
-          "title": "Несанкционированное использование: SpaceX вскрыла схему ВСУ со Starlink",
-          "summary": "В подборке публикаций: tass_agency · Telegram, kommersant · Telegram, rbc_news · Telegram. Подробности и разные версии событий — по ссылкам ниже.",
-          "category": "В фокусе",
-          "sources": [
-            {
-              "name": "tass_agency · Telegram",
-              "url": "https://t.me/tass_agency/412395"
-            },
-            {
-              "name": "kommersant · Telegram",
-              "url": "https://t.me/kommersant/122376"
-            },
-            {
-              "name": "rbc_news · Telegram",
-              "url": "https://t.me/rbc_news/163358"
-            },
-            {
-              "name": "EADaily",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbF9zQ0x6ZHJjNnU5amZabGNqa25aY0pkQ3hvQzN5MEIwcWUwS1Q0ZkRScFBPeFJKX1VpV1NRa0tZM0w4a3BESThDSFpSSld6aXVoTmphSG9Hb1VXTkdDNUJ1VkhCZlI5U3hXdkdtZWdtWlBSNHNkWS1lWjNFNEdNeERVTFk1UWpYUzBhQ3pyRlFLZVpJV0c4azJoVGh2TzdEUmZfQWdrUHVOT3Z30gGwAUFVX3lxTFA2cC1zRjFmM2Z1dFRYSGRXSm1yZ1JXYmwzZzNOX05PSENkUWVzZVJhVl9TZ1F4YlNKLTIxOV8td2o2TWhrd0NYcnBqRG42OWhDZ1lzWVJ6RnZCV01sMmE3aHZMekJxeWpKdjZkTDRLR3hYaFJBZllCbV9mdlVncTZJQ2QySm9qcHNkZUJZaUVrSGJPcTBsbDJRZUJ6ZXpaWm84REVNQlJIcUxubWlpcUFV?oc=5"
-            }
-          ],
-          "publishedAt": "2026-12-23T16:42:00+00:00"
-        },
         {
           "title": "В МИД России обрадовались уходу Гутерриша с поста генсека ООН",
           "summary": "В подборке публикаций: EADaily, BBC, Эксперт. Подробности и разные версии событий — по ссылкам ниже.",
@@ -1298,6 +1274,30 @@
             }
           ],
           "publishedAt": "2026-12-23T00:37:00+00:00"
+        },
+        {
+          "title": "«А кому мы должны доверять?» В Грузии усомнились в надежности Евросоюза",
+          "summary": "В подборке публикаций: ФОНТАНКА.ру, Радио Свобода, DW.com. Подробности и разные версии событий — по ссылкам ниже.",
+          "category": "В фокусе",
+          "sources": [
+            {
+              "name": "ФОНТАНКА.ру",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzSmJpczdQOVkyLXhoYzRFWU5KR3dSa0hrb0cwYmQ2dDFVUTdUc1FvYnNFbnJ3aUZMNng4TDdCb082aWhuYkNMRUtJT0lUZmFkbUdzdnFwWQ?oc=5"
+            },
+            {
+              "name": "Радио Свобода",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOUozV3NoR3BNWGpma0FsMnpjTGFGbXJKTFpwVVlIdFdsLXBMN3hQV1RVWl82YmJOTmNVQk5wYzNkMFB2UWtVSmFhWFlaZnB6TjJWNzZhS1dKVnZvMDdsNkxUakQ2bU1QYzlDT2Vya0xBNFZNcUxET0dxX1E4SnRXa0ZHNmZmblUydzZTWnViUTVJQ1dJWVVBZmR3b2dDNXF1MzNTVEhhRlJianJGZVJ5cdIBswFBVV95cUxNM3R5WlpwN1lWNGN0SDZUc2FvUzdmNXNLQVZjY3o3NGZxSmNpOXY5VWtRYWNmUjQydU1tNUxtSUZJQW5rSlFITWhlZUpOX09SY01Gd2J4WklELWxnLTNXcVkwOFdtY1hEeXFpX0o4dHN3NDl3V0p4b0k2MWVQV2tFX3ozbTRxS05hZzdjaGtBX2pwQ0M0TVhiY2lIcF9nXzVBRkkzTURnXzhUZ0NrZHR2WlRQRQ?oc=5"
+            },
+            {
+              "name": "DW.com",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0RocnVWWTJsVS1xY0t0blJBMHBSbmFIZGstanhjandULVBZX1dYS19uR3ZMZDNiMEJhVUYza3hNSlgySEZXR19HLUpkd0xZTWc5N01zVTdheGhROTBRaXowTUlhT3NfSW1SYjRFNUFxYTJBNG1ZNTdTMnlCRUJQTHUyeWUxbGowbFdiZGk4QzlseDJhd0NQdmlhNNIBmwFBVV95cUxOMGxlVDVPRkRqYjJsUVp2em5rRUxCN1VfY3RlbUJJUXhwc2w5QWxSZWlXcE5mR25mVXNwNzk5T1pXalBqLTNHNmNVNVF3VmVzLTYxV3VIR19ndGdadDVXRzJMN0c1c2lHQ3pjeXpOeFp0cFVRb084azBYMlJUcUdmMFlOZlJydUtkYXNoWHZLM2lnZ2ZvT2V4RWtNQQ?oc=5"
+            },
+            {
+              "name": "Вестник Кавказа",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BoenZJMkFwTWtmTGgyaXh0a0dqVlZxZEphZ1FzWi00elREQTZveVRreEswN0t5Tlp5ekRybjhQbmZIdG51aGdOZ3RnenZXSUtfWUg3MFJrcFRwa3o0VVl4U0d6V0tIbXI4VXBzZXNxVnB1WlhFZEQ3Q09xekFqdkVuY9IBSkFVX3lxTFBHNGFvUHRnVGVwREhocC02VHVqYmtLOV9FLVNVdTVQRWtpRG5weDd0WDJORDhBMmFFVzV0eUZ6b2RSS1hHTmRWdWtR?oc=5"
+            }
+          ],
+          "publishedAt": "2026-12-23T14:47:25+00:00"
         }
       ],
       "russia": [
@@ -1424,6 +1424,18 @@
       ],
       "telegram": [
         {
+          "name": "tass_agency · Telegram",
+          "url": "https://t.me/tass_agency/412407",
+          "publishedAt": "2026-12-23T18:51:39+00:00",
+          "title": "▶ Путин проводит традиционную ежегодную встречу с представителями крупного российского бизнеса. Присоединяйтесь к нашей трансляции . Видео: Раптли/ТАСС…"
+        },
+        {
+          "name": "kommersant · Telegram",
+          "url": "https://t.me/kommersant/122386",
+          "publishedAt": "2026-12-23T18:48:15+00:00",
+          "title": "Португалия обязала граждан России при подаче документов на визу указывать сведения о прохождении военной службы . Заявители должны…"
+        },
+        {
           "name": "rbc_news · Telegram",
           "url": "https://t.me/rbc_news/163363",
           "publishedAt": "2026-12-23T18:40:32+00:00",
@@ -1442,22 +1454,10 @@
           "title": "В пригороде Майкопа силы ПВО уничтожили ракету ВСУ. Пострадавших и разрушений, предварительно, нет. Об этом сообщил глава Республики…"
         },
         {
-          "name": "kommersant · Telegram",
-          "url": "https://t.me/kommersant/122384",
-          "publishedAt": "2026-12-23T18:21:19+00:00",
-          "title": "Экс-нападающего московского «Спартака» Квинси Промеса приговорили к восьми годам лишения свободы. Апелляционный суд Амстердама ужесточил ранее назначенное наказание…"
-        },
-        {
           "name": "rbc_news · Telegram",
           "url": "https://t.me/rbc_news/163361",
           "publishedAt": "2026-12-23T18:16:45+00:00",
           "title": "Визовый центр Португалии в России опубликовал два новых документа для получения шенгенской визы — анкету о военной службе…"
-        },
-        {
-          "name": "tass_agency · Telegram",
-          "url": "https://t.me/tass_agency/412405",
-          "publishedAt": "2026-12-23T18:14:01+00:00",
-          "title": "Доброград станет первым современным городом, который войдет в туристический маршрут \"Золотое кольцо России\". Об этом сообщили в пресс-службе…"
         }
       ],
       "telegramStatus": {
