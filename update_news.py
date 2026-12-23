@@ -15,7 +15,9 @@ def fetch(url,attempts=5):
         try:
             req=urllib.request.Request(url,headers={'User-Agent':'VecherNews/1.0 (public RSS reader)'})
             with opener.open(req,timeout=25) as response:
-                return response.read(3000000).decode('utf-8')
+                data=response.read(3000000)
+            try:return data.decode('utf-8')
+            except UnicodeDecodeError:return data.decode('cp1251',errors='replace')
         except urllib.error.HTTPError as error:
             if error.code not in (429,500,502,503,504) or attempt==attempts-1:raise
             hint=(error.headers.get('Retry-After') or '').strip()
@@ -31,6 +33,44 @@ def words(text):
 def similar(a,b):
     wa,wb=words(a),words(b)
     return len(wa&wb)/max(1,min(len(wa),len(wb)))>=.65 or SequenceMatcher(None,a.lower(),b.lower()).ratio()>.72
+FALLBACK_FEEDS={  # Direct publisher RSS, used only when Google News refuses the request (HTTP 429/503).
+    'world':[
+        ('https://feeds.bbci.co.uk/russian/rss.xml','BBC News Русская служба'),
+        ('https://iz.ru/xml/rss/world.xml','Известия'),
+        ('https://tass.ru/rss/v2.xml','ТАСС'),
+        ('https://lenta.ru/rss/news','Lenta.ru'),
+    ],
+    'russia':[
+        ('https://lenta.ru/rss/news','Lenta.ru'),
+        ('https://rssexport.rbc.ru/rbcnews/news/30/full.rss','РБК'),
+        ('https://www.kommersant.ru/RSS/news.xml','Коммерсантъ'),
+        ('https://tass.ru/rss/v2.xml','ТАСС'),
+        ('https://ria.ru/export/rss2/archive/index.xml','РИА Новости'),
+        ('https://iz.ru/xml/rss/all.xml','Известия'),
+        ('https://www.interfax.ru/rss.asp','Интерфакс'),
+        ('https://rg.ru/xml/index.xml','Российская газета'),
+        ('https://www.vedomosti.ru/rss/news','Ведомости'),
+    ],
+}
+def fallback(section):
+    items=[]
+    for url,publisher in FALLBACK_FEEDS[section]:
+        try:root=ET.fromstring(fetch(url,attempts=2))
+        except Exception as error:
+            print(f'fallback {section} {publisher}: {type(error).__name__}',flush=True);continue
+        kept=0
+        for rank,item in enumerate(root.findall('./channel/item')[:25]):
+            try:
+                date=email.utils.parsedate_to_datetime(item.findtext('pubDate')).astimezone(UTC)
+                if not NOW-dt.timedelta(hours=24)<=date<=NOW+dt.timedelta(minutes=10):continue
+                title=html.unescape(item.findtext('title') or '').strip()
+                link=(item.findtext('link') or '').strip()
+                if not title or not link.startswith('https://'):continue
+                items.append({'title':title,'date':date.isoformat(),'publisher':publisher,'url':link,'rank':rank,'related':[]})
+                kept+=1
+            except (TypeError,ValueError):continue
+        print(f'fallback {section} {publisher}: {kept} fresh items',flush=True)
+    return items
 def feed(section):
     topic='WORLD' if section=='world' else 'NATION'
     url=f'https://news.google.com/rss/headlines/section/topic/{topic}?hl=ru&gl=RU&ceid=RU:ru'
@@ -125,11 +165,22 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         jobs={key:pool.submit(feed,key) for key in ['world','russia']}
         telegram_jobs={name:pool.submit(telegram,name) for name in ['rbc_news','kommersant','tass_agency']}
-        sections={key:job.result() for key,job in jobs.items()}
+        sections={};feed_errors=[]
+        for key,job in jobs.items():
+            try:sections[key]=job.result()
+            except Exception as error:feed_errors.append(f'Google News {key}: {error}')
         posts=[];errors=[]
         for name,job in telegram_jobs.items():
             try:posts.extend(job.result())
             except Exception:errors.append(name)
+    used_fallback=False
+    if feed_errors:
+        for message in feed_errors:print(message,flush=True)
+        for key in ('world','russia'):
+            if key in sections:continue
+            pool=fallback(key)
+            if len(pool)<10:raise RuntimeError('; '.join(feed_errors)+f'; direct publisher feeds for {key} gave only {len(pool)} fresh items')
+            sections[key]=pool;used_fallback=True
     world=select(sections['world'],posts,[])
     russia=select(sections['russia'],posts,[n['title'] for n in world])
     posts.sort(key=lambda x:x['publishedAt'],reverse=True)
@@ -140,6 +191,7 @@ def main():
         title=' '.join(post['text'].split()[:18]).strip()
         telegram_items.append({k:post[k] for k in ('name','url','publishedAt')}|{'title':title+'…'})
     note='Автоматическая подборка русскоязычных СМИ. Telegram отмечен прямыми ссылками; свежие посты каналов доступны ниже. Рейтинг отражает освещение темы, а не число репостов.'
+    if used_fallback:note+=' Ленты Google News не отвечали, поэтому выпуск собран по прямым RSS издательств.'
     if errors:note+=' Не удалось проверить: '+', '.join(errors)+'.'
     issue={'date':day.isoformat(),'releaseAt':release.isoformat(),'updatedAt':NOW.isoformat(),'prepared':True,'note':note,'world':world,'russia':russia,'telegram':telegram_items,'telegramStatus':{'checked':len(posts),'unavailable':errors}}
     editions=[x for x in editions if x['date']!=issue['date']]+[issue]
