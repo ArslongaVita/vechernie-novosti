@@ -1,5 +1,5 @@
 """Collect a dated Russian-language issue; no paid API or credentials required."""
-import concurrent.futures, datetime as dt, email.utils, html, json, re
+import concurrent.futures, datetime as dt, email.utils, html, json, re, time, urllib.error
 import urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from difflib import SequenceMatcher
@@ -7,10 +7,25 @@ from difflib import SequenceMatcher
 UTC=dt.timezone.utc
 NOW=dt.datetime.now(UTC)
 STOP=set('который которые после перед также этого сегодня сообщил сообщила сообщает заявил заявила россии россия российский российские года стало будет новости'.split())
-def fetch(url):
-    req=urllib.request.Request(url,headers={'User-Agent':'VecherNews/1.0 (public RSS reader)'})
-    with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(req,timeout=25) as response:
-        return response.read(3000000).decode('utf-8')
+def fetch(url,attempts=5):
+    # News aggregators and Telegram rate-limit shared CI addresses (HTTP 429/5xx): wait and retry.
+    opener=urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    for attempt in range(attempts):
+        delay=5*(2**attempt)
+        try:
+            req=urllib.request.Request(url,headers={'User-Agent':'VecherNews/1.0 (public RSS reader)'})
+            with opener.open(req,timeout=25) as response:
+                return response.read(3000000).decode('utf-8')
+        except urllib.error.HTTPError as error:
+            if error.code not in (429,500,502,503,504) or attempt==attempts-1:raise
+            hint=(error.headers.get('Retry-After') or '').strip()
+            if hint.isdigit():delay=max(delay,min(60,int(hint)))
+            reason=f'HTTP {error.code}'
+        except (urllib.error.URLError,TimeoutError,ConnectionError) as error:
+            if attempt==attempts-1:raise
+            reason=type(error).__name__
+        print(f'{url} -> {reason}; retry in {delay}s',flush=True)
+        time.sleep(delay)
 def words(text):
     return {w[:7] for w in re.findall(r'[а-яёa-z0-9]+',text.lower()) if len(w)>3 and w not in STOP}
 def similar(a,b):
